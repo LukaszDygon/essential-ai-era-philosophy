@@ -2,11 +2,33 @@
 
 A guide to living well anyway. Eleven short interactive chapters, laid out like a book of hours, about work, money, skill, freedom and purpose when machines do most of the paid work.
 
-It is a plain static site with no build step and no tracking. Open `index.html`, or read it online at https://lukaszdygon.github.io/essential-ai-era-philosophy/. Answers are kept only in the reader's own browser.
+It is a plain static site, online at https://lukaszdygon.github.io/essential-ai-era-philosophy/. There is no build step, no framework and no tracking. Answers are kept only in the reader's own browser.
 
-- `content.js`: nearly all the text
-- `app.js`: page layout and interactions
-- `style.css`: design
+## Running it
+
+Browsers won't load JavaScript modules from a double-clicked file, so start a small web server in this folder and open http://localhost:8000:
+
+    python3 -m http.server
+
+Pushing to `main` publishes the site.
+
+## Where things are
+
+| To change | Edit |
+| --- | --- |
+| Any wording, quotation or picture | `index.html`. Each chapter is one `<section>`, marked with a comment |
+| Colours and typefaces | `css/base.css`. Each chapter has one line with its paper colour |
+| Navigation and page layout | `css/layout.css` |
+| Buttons, boxes and sliders | `css/controls.css` |
+| How an exercise looks | `css/exercises.css` |
+| The lists in the exercises (costs, skills, values) | `js/data.js` |
+| How an exercise works | its file in `js/exercises/` |
+| Starting answers, and saving | `js/state.js` |
+| The money and time sums | `js/sums.js` |
+
+Every exercise has a `setup()`, which runs once, and a `draw()`, which runs each time its chapter opens. `js/main.js` lists which exercise belongs to which chapter.
+
+To add a chapter, copy a `<section>` in `index.html`, add a link to the navigation at the top, give it a colour in `css/base.css`, and add its exercise to `js/main.js`. The curve in the navigation is spaced for eleven chapters, so adjust the numbers under `.hours li` in `css/layout.css` as well.
 
 ## Credits
 

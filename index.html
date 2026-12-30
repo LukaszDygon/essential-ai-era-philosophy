@@ -1,9 +1,1259 @@
 <!DOCTYPE html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>You don’t own the castle</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.png" sizes="180x180" type="image/png"><link rel="apple-touch-icon" href="favicon.png"><link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="style.css"></head>
-<body data-h="cover">
-<nav id="arc" aria-label="The eight hours"></nav>
-<main id="main"></main>
-<script src="content.js"></script><script src="app.js"></script>
-</body></html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>You don’t own the castle</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" sizes="180x180" type="image/png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/controls.css">
+  <link rel="stylesheet" href="css/exercises.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-chapter="cover">
+
+<!-- --n is the chapter's place on the curve, counting from 0 -->
+<nav class="hours" aria-label="Chapters">
+  <svg viewBox="0 0 100 92" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 51.6 Q50 -15.6 100 51.6"/>
+  </svg>
+  <ol>
+    <li style="--n: 0"><a href="#matins">Matins</a></li>
+    <li style="--n: 1"><a href="#lauds">Lauds</a></li>
+    <li style="--n: 2"><a href="#prime">Prime</a></li>
+    <li style="--n: 3"><a href="#labours">Labours</a></li>
+    <li style="--n: 4"><a href="#terce">Terce</a></li>
+    <li style="--n: 5"><a href="#sext">Sext</a></li>
+    <li style="--n: 6"><a href="#none">None</a></li>
+    <li style="--n: 7"><a href="#vespers">Vespers</a></li>
+    <li style="--n: 8"><a href="#habit">Habit</a></li>
+    <li style="--n: 9"><a href="#examen">Examen</a></li>
+    <li style="--n: 10"><a href="#compline">Compline</a></li>
+  </ol>
+  <a class="home" href="#cover">You don’t own the castle</a>
+</nav>
+
+<main>
+
+<!-- COVER -->
+<section id="cover" class="chapter">
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/cover.webp" alt="Woodcut: an old ploughman follows his plough at sunset while Death whips the horses">
+      <figcaption>An old man ploughs at sunset while Death drives the horses. <a href="https://clevelandart.org/art/1929.168">Hans Holbein, The Ploughman, about 1526</a>.</figcaption>
+    </figure>
+    <div>
+      <h1 tabindex="-1">You don’t own the castle</h1>
+      <p class="subtitle">A guide to living well anyway</p>
+      <blockquote>
+        <p>As for me, I love life and cultivate it as God has been pleased to grant it to us.</p>
+        <footer>
+          Michel de Montaigne, Essays. <a href="https://plato.stanford.edu/entries/montaigne/">Quoted in the Stanford Encyclopedia</a>
+        </footer>
+      </blockquote>
+      <p>The machines that are taking over paid work belong to a small number of people, and you aren’t one of them. Nobody asked you about it. Your job is less safe than you were brought up to expect, and so is everything you’ve saved.</p>
+      <p>You’ll be told to run faster. Learn the new tools, work the weekends, beat the others. A few people will win that way, and they’ll be held up to the rest of us as proof. There are far more runners than prizes, and you have a family, and children can’t eat the hope of a prize.</p>
+      <p>There’s older advice than that. For most of history nearly everybody lived under somebody richer, and some of them refused to be made small by it. Epicurus lived on bread and water and said he was happy. Jane Addams spent most of her life among poor families in Chicago and wrote down what helped. They worked out how much is enough, what a day is for and who to share it with, and you can use all of it this week.</p>
+      <p>The eleven chapters follow a monk’s day, from the prayers in the middle of the night to the last ones before bed. Read them in order if you can, because your answers carry over from one to the next, and the last chapter turns them into a set of rules for your own house.</p>
+      <p class="small">An AI called Claude wrote this, for one person who asked for it. The quotations belong to the people named beside them, and the pictures were cut in wood by hand about five hundred years ago.</p>
+      <a class="button primary" href="#matins">Begin</a>
+    </div>
+  </header>
+</section>
+
+<!-- MATINS -->
+<section id="matins" class="chapter" hidden>
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/matins.webp" alt="Woodcut: a duchess sits up in a canopied bed as two skeletons pull at the covers" loading="lazy">
+      <figcaption>Death comes for a duchess in the night and pulls off her covers. <a href="https://clevelandart.org/art/1929.167">Hans Holbein, The Duchess, about 1526</a>.</figcaption>
+    </figure>
+    <div>
+      <p class="chapter-name">Matins</p>
+      <h2 tabindex="-1">Eighty-eight men without a watch</h2>
+      <p>Around 1930 the textile mill in Marienthal, a village near Vienna, closed down. Three families in every four lost wages because of it. A team of young researchers went out to see what happens to people when the work stops, and one of them moved in for six weeks.</p>
+      <p>You’d think that men with nothing but free time would get a lot done. The researchers found the opposite. People did less than before, expected less, and lost track of the days until Sunday felt the same as any other. When they were asked to fill in a sheet saying how they spent each hour, most of them couldn’t do it. The team checked a hundred men and found that eighty-eight had stopped wearing a watch.</p>
+      <p>Being short of money doesn’t explain that. They already owned the watches. They’d stopped wearing them because nobody was expecting them anywhere.</p>
+    </div>
+  </header>
+
+  <div class="page">
+    <blockquote class="lead-quote">
+      <p>The stage sets collapse. Rising, streetcar, four hours in the office or the factory, meal, streetcar, four hours of work, meal, sleep, and Monday Tuesday Wednesday Thursday Friday Saturday and Sunday according to the same rhythm …</p>
+      <footer>
+        Albert Camus, The Myth of Sisyphus. <a href="https://plato.stanford.edu/entries/camus/">Quoted in the Stanford Encyclopedia</a>
+        <p>This is Camus on how the routine of a working life can suddenly stop making sense.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <div class="page columns">
+    <div>
+      <h3>What you lose besides the money</h3>
+      <p>Lie awake over your job and you’ll tell yourself it’s the money. Some of it is. The rest has no name at three in the morning, so it all gets charged to the bills, and you can save every penny you earn and still wake up frightened.</p>
+      <p>Two philosophers, Anca Gheaus and Lisa Herzog, gave the rest of it names. Work is where people get good at something. It’s where they’re useful, where they have company, and where somebody notices what they’ve done. Marienthal adds one more, a reason to know what time it is.</p>
+      <p>Nobody asked whether you wanted all of that kept in one building that belongs to somebody else. It ended up there because you did. Now a manager you’ve met twice can finish off your friendships, your pride and the shape of your mornings in a ten-minute call, and thank you for your service while doing it. You’d never have signed that contract if you’d seen it written down. You’ve been living under it for years.</p>
+    </div>
+    <div>
+      <h3>Find out what your job is holding up</h3>
+      <p>So go in and count what’s yours while you still have a key. Each candle below is one thing your job gives you. Set it by what you get today, whatever it used to be. A good many people find that the pride went out years ago and they’ve been commuting to a wage.</p>
+      <p>Then take the job away and look at what’s still burning. Whatever goes dark has to be lit somewhere else, in a choir, a workshop or a friend’s kitchen, and you have to start while you’re still tired from work and would rather sit down. The men of Marienthal had all the time in the world to do it afterwards. They did less and less with it.</p>
+    </div>
+  </div>
+
+  <div class="exercise">
+    <div class="page">
+      <h3>The candles</h3>
+      <p>Slide each one to match how much of it you get from work. If there’s one you could only ever get from an employer, put a cross in the box under it.</p>
+      <div class="candles"></div>
+      <button class="primary" name="takeJobAway">Take the job away</button>
+      <p class="result" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>When you can’t sleep</h3>
+    <ol class="steps">
+      <li>Write the fear down as a full sentence. “I’m scared about the future” is too vague to do anything with. “We can’t pay the rent after June” is a problem you can work on.</li>
+      <li>Mark whether it’s about money or about one of the other five. They need different answers.</li>
+      <li>Write down one thing you can do about it tomorrow, such as making a call or filling in a form.</li>
+      <li>Then get out of bed for a while. Lying there going over it again won’t produce a better plan.</li>
+    </ol>
+  </div>
+
+  <div class="page">
+    <h3>On the other hand</h3>
+    <p>Gheaus and Herzog think a job is still the best place to find these things, because work eats most of our waking hours, and that a country which lets good work disappear has wronged the people who did it. It has. Say so, as loudly as you like. You’ll still need somebody expecting you on Tuesday.</p>
+  </div>
+
+  <div class="page quotes">
+    <blockquote>
+      <p>The workplace is the single most important site of cooperative interaction and sociability among adult citizens outside the family.</p>
+      <footer>
+        Cynthia Estlund. <a href="https://plato.stanford.edu/entries/work-labor/">Quoted in the Stanford Encyclopedia</a>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>A sense of social recognition or identity can be rooted in domains of human life besides employment, such as volunteer work, family life, religion, or friendship.</p>
+      <footer>
+        <a href="https://plato.stanford.edu/entries/work-labor/">Stanford Encyclopedia, Work and Labor</a>
+      </footer>
+    </blockquote>
+  </div>
+
+  <footer class="page row">
+    <a class="button primary" href="#lauds">Next: You’re going to get cheaper</a>
+  </footer>
+</section>
+
+<!-- LAUDS -->
+<section id="lauds" class="chapter" hidden>
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/lauds.webp" alt="Woodcut: Death drags a merchant away from his bales of goods beside the ships" loading="lazy">
+      <figcaption>Death drags a merchant away from his goods just as his ships come in. <a href="https://clevelandart.org/art/1922.251">Hans Holbein, The Merchant, about 1526</a>.</figcaption>
+    </figure>
+    <div>
+      <p class="chapter-name">Lauds</p>
+      <h2 tabindex="-1">You’re going to get cheaper</h2>
+      <p>In 1802 a handloom weaver in England earned about 21 shillings a week. It was good money and there was plenty of work. By 1809 the average was down to 14 shillings.</p>
+      <p>The weavers were as good as they’d ever been. But the good pay had drawn in far too many people, and employers could always find somebody who’d do it for less. In 1807 more than 130,000 people signed a petition for a minimum wage, and Parliament turned the idea down. Then the power loom spread, and a boy with no training could weave three and a half pieces in the time a skilled man took to weave one.</p>
+    </div>
+  </header>
+
+  <div class="page">
+    <blockquote class="lead-quote">
+      <p>The value or worth of a man is, as of all other things, his price—that is to say, so much as would be given for the use of his power …</p>
+      <footer>
+        Thomas Hobbes, Leviathan. <a href="https://plato.stanford.edu/entries/respect/">Quoted in the Stanford Encyclopedia</a>
+      </footer>
+    </blockquote>
+  </div>
+
+  <div class="page columns">
+    <div>
+      <h3>Your price was never about you</h3>
+      <p>If a machine is learning to do what you do, this is coming for you. You’ll do the same work as well as you ever did, and somebody across a table will offer you half. They’ll be sorry about it. And on the way home you’ll start to wonder what’s wrong with you.</p>
+      <p>Nothing is wrong with you. But Thomas Hobbes wrote in 1651 that a person’s worth is their price, whatever somebody else will pay for the use of them, and most of us have quietly taken his side. We say we don’t believe it. Then a pay rise comes and we walk taller for a week. If you let the money tell you that you were somebody on the way up, you’ll have to listen to it on the way down.</p>
+    </div>
+    <div>
+      <h3>Decide what you’re worth before they tell you</h3>
+      <p>Immanuel Kant’s answer ought to be nailed over the door of every recruitment office. Some things have a price, he said, because something else just as good can be put in their place. An hour of weaving can be replaced. Your sister can’t be, and neither can the man who sweeps the station. Kant called that dignity, and he meant it for every human being alive, including the ones who are no use to anyone.</p>
+      <p>Make up your mind about that while things are going well. After eleven rejections you won’t have the strength to work it out, and you’ll fall back on whatever you believed before.</p>
+      <p>Then think what would really be gone on the day nobody wanted to pay you. An hour of your work would sell for less, and your job title would go. Everything you’ve ever learned would still be in your head. Every promise you’ve kept would still have been kept. The person who loves you most would look up when you came through the door, exactly as they did the day before.</p>
+    </div>
+  </div>
+
+  <div class="exercise">
+    <div class="page">
+      <h3>Revision</h3>
+      <p>Try to answer each question before you open it. You’ll remember far more that way than by reading the chapters again.</p>
+      <div class="questions">
+        <details>
+          <summary>What did the researchers in Marienthal notice about a hundred men?</summary>
+          <p>Eighty-eight of them weren’t wearing a watch, because nobody was expecting them anywhere.</p>
+        </details>
+        <details>
+          <summary>Apart from the wage, what can a job give you?</summary>
+          <p>You get good at something, you’re useful, you have company, people recognise what you do, and you have a reason to know what time it is.</p>
+        </details>
+        <details>
+          <summary>The weavers were as good as ever. Why did their pay fall?</summary>
+          <p>Too many people had joined the trade, so employers could always find somebody cheaper. Later the power loom did the same work faster.</p>
+        </details>
+        <details>
+          <summary>What did Kant think was the difference between a price and dignity?</summary>
+          <p>A thing has a price if you can swap it for something just as good. Nobody can be swapped like that, so everybody has dignity, whatever they earn.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>How to stop thinking like Hobbes</h3>
+    <ol class="steps">
+      <li>Listen to how you talk about people in badly paid jobs. Whatever you think of them now, you’ll think of yourself if you ever join them.</li>
+      <li>When a stranger asks what you do, tell them about something you aren’t paid for. It feels strange, and noticing how strange it feels will teach you a lot.</li>
+      <li>For one week, write down each thing you did that somebody was glad of and nobody paid for. If the list is empty at the end, you’ve found something to fix.</li>
+    </ol>
+  </div>
+
+  <div class="page">
+    <h3>On the other hand</h3>
+    <p>Comfortable people love telling poor people about their dignity, because it’s cheaper than paying them. Dignity doesn’t feed a child. Simone Weil left her teaching job in 1934 to work in factories, and she knew her philosophy as well as anybody living. What she brought home was humiliation. Hold on to your worth, and fight for the wages as well.</p>
+  </div>
+
+  <div class="page quotes">
+    <blockquote>
+      <p>As an end in himself he possesses a dignity by which he exacts respect for himself from all other beings in the world.</p>
+      <footer>
+        Immanuel Kant, The Metaphysics of Morals. <a href="https://plato.stanford.edu/entries/respect/">Quoted in the Stanford Encyclopedia</a>
+        <p>This covers everybody, whatever they earn.</p>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>There is as much dignity in tilling a field as in writing a poem.</p>
+      <footer>
+        Booker T. Washington, Up from Slavery. <a href="https://plato.stanford.edu/entries/work-labor/">Quoted in the Stanford Encyclopedia</a>
+        <p>Washington ran a college where students learned trades as well as books.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <footer class="page row">
+    <a class="button primary" href="#prime">Next: How long can you say no?</a>
+  </footer>
+</section>
+
+<!-- PRIME -->
+<section id="prime" class="chapter" hidden>
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/prime.webp" alt="Woodcut: a rich man cries out in a barred vault while Death scoops up his coins" loading="lazy">
+      <figcaption>Death helps himself to a rich man’s gold, in a vault with bars on the window. <a href="https://clevelandart.org/art/1929.161">Hans Holbein, The Rich Man, about 1526</a>.</figcaption>
+    </figure>
+    <div>
+      <p class="chapter-name">Prime</p>
+      <h2 tabindex="-1">How long can you say no?</h2>
+      <p>Epicurus thought pleasure was the point of life, and he has been called a glutton for it ever since. What he mostly ate was bread, with water to drink. In one letter he asks a friend to send him a small pot of cheese, so that he can have a feast when he feels like it.</p>
+      <p>He’d worked out something that most well-paid people never do. If you need a lot to be happy, then anyone who can take it away from you owns you. If a bit of cheese is a feast, there’s very little left that people can threaten you with.</p>
+    </div>
+  </header>
+
+  <div class="page">
+    <blockquote class="lead-quote">
+      <p>The greatest benefit of self-sufficiency is freedom.</p>
+      <footer>
+        Epicurus, Vatican Sayings. <a href="https://plato.stanford.edu/entries/epicurus/">Quoted in the Stanford Encyclopedia</a>
+      </footer>
+    </blockquote>
+  </div>
+
+  <div class="page columns">
+    <div>
+      <h3>Your bills decide who can push you around</h3>
+      <p>Hardly anybody decides to need three thousand a month. It grows in the dark. You get a raise, you’re worn out, you’ve earned something nice, and a year later the something nice is a direct debit. Every one of those payments is a promise to go on earning at least this much. Make enough of them and you’ll swallow anything: the insult in the meeting, the work you’re ashamed of, the phone call on Sunday night.</p>
+      <p>People lie awake asking how much they’ve got. There’s no bottom to that question, because somebody always has more. Ask how many months you could go on saying no. A household with a hundred thousand saved that spends five thousand a month can hold out for less than two years. If it spends two thousand, it can hold out for more than four, on exactly the same savings. That’s two more years of looking a bad offer in the face and turning it down, and it was paid for by driving the old car.</p>
+    </div>
+    <div>
+      <h3>Work out your own number</h3>
+      <p>Put your own figures in. The ones there now are for a family of three with a hundred thousand in savings. Pensions and benefits are left out on purpose. Don’t stake your children’s home on a promise that somebody else can break.</p>
+      <p>Cut a few things and see how little most of them were doing for you. Then move the slider for sharing your home, and watch it beat all the others put together. Nobody wants to hear that. We’ve been taught that a front door of our own is what success looks like, and we give up decades to pay for it. Epicurus bought a house and a garden outside Athens and filled it with his friends. People told filthy stories about them for centuries, and they sat in the shade and ate their bread.</p>
+    </div>
+  </div>
+
+  <div class="exercise">
+    <div class="page">
+      <div class="exercise-columns">
+        <div>
+          <h3>What a month costs</h3>
+          <p>Put your own figures in, and take the cross off anything you could do without.</p>
+          <ul class="list costs"></ul>
+        </div>
+        <div class="tally">
+          <h3>How long it would last</h3>
+          <strong class="big-number" data-years></strong>
+          <div class="sacks" aria-hidden="true"></div>
+          <p class="summary" aria-live="polite"></p>
+          <label class="slider">
+            <span>People in your household <output></output></span>
+            <input type="range" name="family" min="1" max="8" step="1">
+          </label>
+          <label class="slider">
+            <span>Others who’d share the roof <output></output></span>
+            <input type="range" name="sharing" min="0" max="8" step="1">
+          </label>
+          <label class="slider">
+            <span>Your household still earns, each month <output></output></span>
+            <input type="range" name="earnings" min="0" max="5000" step="50">
+          </label>
+          <label class="slider">
+            <span>In the store <output></output></span>
+            <input type="range" name="savings" min="0" max="500000" step="5000">
+          </label>
+          <label class="slider">
+            <span>Growth, after prices rise <output></output></span>
+            <input type="range" name="growth" min="0" max="6" step="0.5">
+          </label>
+          <label class="slider">
+            <span>A crash takes <output></output></span>
+            <input type="range" name="crash" min="0" max="80" step="5">
+          </label>
+        </div>
+      </div>
+      <p class="small">This is a rough sum, so don’t treat it as financial advice. It’s in today’s prices. For sharing, it assumes a home for four costs about twice as much as a home for one, which is the usual rough rule. Anything you save in the next chapter has already been taken off.</p>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>How to need less without hating your life</h3>
+    <ol class="steps">
+      <li>Begin with housing, food, heating and transport. That’s where the money goes. Giving up coffee will annoy you every day and save you almost nothing.</li>
+      <li>Drop something for a month before deciding. If you’ve forgotten about it by the end, it can go for good. If you’ve missed it every day, put it back and stop feeling guilty about it.</li>
+      <li>Look hard at anything you buy so that other people will see it.</li>
+      <li>Keep paying for the dentist, your medicine and having friends round. You’ll pay more later if you cut those.</li>
+      <li>Agree it with the people you live with. If you impose a budget on your family, they’ll be hiding receipts within a fortnight.</li>
+    </ol>
+  </div>
+
+  <div class="page">
+    <h3>On the other hand</h3>
+    <p>The rich have been preaching simplicity to the poor for as long as there have been rich people, and it has always been a cheap way to treat them. Be suspicious of anybody who recommends frugality from a warm room. Choosing to live on little can set you free. Shivering because you can’t pay for heat is an injury, and nobody should dress it up as wisdom.</p>
+  </div>
+
+  <div class="page quotes">
+    <blockquote>
+      <p>Epicurus was famously content with little, since on such a diet a small delicacy is as good as a feast.</p>
+      <footer>
+        <a href="https://plato.stanford.edu/entries/epicurus/">Stanford Encyclopedia, Epicurus</a>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>One should keep the level of one’s resources high enough to secure the leisure necessary for such a life, but not so high that one’s external equipment becomes a burden and a distraction rather than an aid to living well.</p>
+      <footer>
+        <a href="https://plato.stanford.edu/entries/aristotle-ethics/">Stanford Encyclopedia, Aristotle’s Ethics</a>
+        <p>The life he had in mind was a philosopher’s.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <footer class="page row">
+    <a class="button primary" href="#labours">Next: Being poor takes skill</a>
+  </footer>
+</section>
+
+<!-- LABOURS -->
+<section id="labours" class="chapter" hidden>
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/labours.webp" alt="Woodcut: a family at work outdoors, one shaping timber, one sewing beside a cradle, children gathering wood chips" loading="lazy">
+      <figcaption>A family far from home. One cuts timber, one sews, and the children pick up the chips. <a href="https://clevelandart.org/art/1959.99.15">Albrecht Dürer, The Repose in Egypt, about 1501</a>.</figcaption>
+    </figure>
+    <div>
+      <p class="chapter-name">Labours</p>
+      <h2 tabindex="-1">Being poor takes skill</h2>
+      <p>In 1896 Jane Addams went to Russia to meet her hero. She ran Hull House in Chicago, which gave poor immigrants classes, childcare and a place to go. Leo Tolstoy, who was a count, had given up fine living to work in the fields like a peasant, and she admired him enormously.</p>
+      <p>Tolstoy took hold of her sleeve, pulled it out to its full width, and told her there was enough cloth in it to make a frock for a little girl. Then he asked who fed her. When she admitted that her money came from a farm she didn’t work on, he called her an absentee landlord. She left feeling awful, and decided that when she got home she would spend two hours every morning baking bread.</p>
+      <p>She got home and found people waiting to see her as soon as she’d finished breakfast, along with piles of letters. They needed help and they couldn’t eat her principles. She gave up on the baking.</p>
+    </div>
+  </header>
+
+  <div class="page">
+    <blockquote class="lead-quote">
+      <p>Work is of two kinds: first, altering the position of matter at or near the earth’s surface relatively to other such matter; second, telling other people to do so.</p>
+      <footer>
+        Bertrand Russell, In Praise of Idleness. <a href="https://plato.stanford.edu/entries/work-labor/">Quoted in the Stanford Encyclopedia</a>
+        <p>He adds that the first kind is unpleasant and ill paid, and the second is pleasant and highly paid.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <div class="page columns">
+    <div>
+      <h3>Cheap living is a lot of work</h3>
+      <p>Addams could put the bread down, because she had other work to do. If your income falls a long way, you won’t get to choose. People who’ve never been short of money imagine poverty as a kind of peace and quiet. It’s a second job. You cross town for the cheaper shop. You lose a day waiting for a repairman who doesn’t come. You learn how the sink works lying on your back with a torch in your mouth, because the person who knows costs a week’s food.</p>
+      <p>There’ll be more of it. Companies sell to whatever customers have got, and when millions of people have no money and long days, their days are what will be taken. You’ll assemble it, queue for it, mend it and wait on hold for it. Be furious, and learn how to do it anyway. A family that can keep itself warm, feed itself and patch itself up is very hard to frighten.</p>
+    </div>
+    <div>
+      <h3>Learn what your house needs</h3>
+      <p>What Addams had to ask in the end was who the bread was for. She’d wanted it for her conscience. Plenty of people still do, and they’ll spend four hundred pounds on equipment so that they can be photographed with a jar of jam. Learn what keeps your own people warm, fed and well, and leave the jam to the photographers.</p>
+      <p>The economist Amartya Sen pointed out that a bicycle is only useful to somebody who can ride it. Give two families a sack of dried beans each. One of them has a month of dinners, and the other has a sack of dried beans. What the first family knows can’t be repossessed. It goes with them through every redundancy, every move and every bad winter, and their children will have it after them.</p>
+      <p>Take one skill this season and learn it until you could do it half asleep. Somebody within walking distance already knows how. Knock on the door and ask. Most people have gone years without anybody wanting to know what they know.</p>
+    </div>
+  </div>
+
+  <div class="exercise">
+    <div class="page">
+      <h3>What could your house take on?</h3>
+      <p>Put a cross by anything you’d try. The money and hours are rough guesses, so change them once you know better.</p>
+      <div class="exercise-columns">
+        <ul class="list labours"></ul>
+        <div class="tally">
+          <strong class="big-number" data-total="hours"></strong>
+          <p class="summary" aria-live="polite"></p>
+          <ul class="stats">
+            <li><strong data-total="saved"></strong> saved a month</li>
+            <li><strong data-total="setup"></strong> to set up</li>
+            <li><strong data-total="rate"></strong> earned per hour</li>
+          </ul>
+          <p>If you can earn more than that per hour elsewhere, do that and pay someone. If you can’t, this is the best-paid work you’ve got, and nobody can sack you from it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>Some notes on each</h3>
+    <p>Open whichever one you’re starting with and leave the others shut for now.</p>
+    <div class="questions">
+      <details>
+        <summary>Heat</summary>
+        <dl>
+          <dt>Mostly it’s about</dt>
+          <dd>Stopping the warm air getting out. After that, keeping people warm, which is far cheaper than warming rooms.</dd>
+          <dt>To begin</dt>
+          <dd>On a windy day, wet the back of your hand and go round the doors and windows. Stuff or seal wherever you feel cold. Then choose one room to be the warm one this winter, and bring the lamps in.</dd>
+          <dt>Leave alone</dt>
+          <dd>New heating systems, until the gaps are done. Never cover a vent or a flue, and leave mains wiring to an electrician.</dd>
+          <dt>You’re there when</dt>
+          <dd>You can sit and read for an hour in January without getting cold.</dd>
+        </dl>
+      </details>
+      <details>
+        <summary>Space</summary>
+        <dl>
+          <dt>Mostly it’s about</dt>
+          <dd>Getting two uses out of a room. Most rooms are empty for most of the day.</dd>
+          <dt>To begin</dt>
+          <dd>Walk round and write down when each room is used. The spare room and the dining table are usually the least used.</dd>
+          <dt>Leave alone</dt>
+          <dd>Buying storage. If you haven’t touched something for a year, sell it or give it away.</dd>
+          <dt>You’re there when</dt>
+          <dd>You could give a friend a bed tonight at an hour’s notice.</dd>
+        </dl>
+      </details>
+      <details>
+        <summary>Food</summary>
+        <dl>
+          <dt>Mostly it’s about</dt>
+          <dd>Having about ten cheap meals you can make without a recipe.</dd>
+          <dt>To begin</dt>
+          <dd>Make one big pot of beans or lentils and see how many different suppers you get out of it. Dried kidney beans need soaking and then ten minutes of hard boiling, or they’ll make you properly ill.</dd>
+          <dt>Leave alone</dt>
+          <dd>Growing your own potatoes to save money. They’re cheap already. Herbs, salad and soft fruit are the ones that pay.</dd>
+          <dt>You’re there when</dt>
+          <dd>There’s nothing in the fridge and you can still feed four people.</dd>
+        </dl>
+      </details>
+      <details>
+        <summary>Medicine</summary>
+        <dl>
+          <dt>Mostly it’s about</dt>
+          <dd>The dull things that work: sleep, walking, clean teeth, vaccinations and not smoking.</dd>
+          <dt>To begin</dt>
+          <dd>Make a page for each person in the house, with what they take, what they’re allergic to and what’s normal for them. Stick it inside a cupboard door.</dd>
+          <dt>Leave alone</dt>
+          <dd>Diagnosing people. For chest pain, a face that droops on one side, trouble breathing, a stiff neck with a fever, or a hot, floppy baby, get help straight away.</dd>
+          <dt>You’re there when</dt>
+          <dd>You’d notice quickly if someone wasn’t right, because you know what they’re usually like.</dd>
+        </dl>
+      </details>
+      <details>
+        <summary>Repair</summary>
+        <dl>
+          <dt>Mostly it’s about</dt>
+          <dd>Taking photographs as you take the thing to bits, so that you can get it back together.</dd>
+          <dt>To begin</dt>
+          <dd>Start with something that’s already broken and doesn’t matter. Look for a repair café, or a neighbour who fixes things.</dd>
+          <dt>Leave alone</dt>
+          <dd>Microwaves, gas, and anything on mains electricity, until someone who knows what they’re doing has stood next to you and shown you.</dd>
+          <dt>You’re there when</dt>
+          <dd>When something breaks, your first thought is to open it up.</dd>
+        </dl>
+      </details>
+      <details>
+        <summary>Purpose</summary>
+        <dl>
+          <dt>Mostly it’s about</dt>
+          <dd>Being needed by somebody.</dd>
+          <dt>To begin</dt>
+          <dd>Invite one person to dinner on a particular day. Offer to teach somebody a thing you know, even if it’s only how to do fractions.</dd>
+          <dt>Leave alone</dt>
+          <dd>Searching for your purpose by thinking about it. Go and help someone, and pay attention to which kinds of help you’d do again.</dd>
+          <dt>You’re there when</dt>
+          <dd>If you didn’t turn up, someone would ring to ask why.</dd>
+        </dl>
+      </details>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>On the other hand</h3>
+    <p>Doing everything yourself sounds noble until you ask who’s actually doing it. In house after house it’s one woman, who was tired before any of this began. Put the list on the wall with names against it, and change the names. And keep your neighbours close. Nobody in history has been self-sufficient, and a household that tries will break its own back.</p>
+  </div>
+
+  <div class="page quotes">
+    <blockquote>
+      <p>The materials of action are indifferent, but the use we make of them is not indifferent.</p>
+      <footer>
+        Epictetus, Discourses. <a href="https://plato.stanford.edu/entries/epictetus/">Quoted in the Stanford Encyclopedia</a>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>… were these all to be pushed aside and asked to wait while I saved my soul by two hours’ work at baking bread?</p>
+      <footer>
+        Jane Addams, Twenty Years at Hull-House. <a href="https://plato.stanford.edu/entries/addams-jane/">Quoted in the Stanford Encyclopedia</a>
+        <p>This is Addams explaining why she dropped Tolstoy’s idea.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <footer class="page row">
+    <a class="button primary" href="#terce">Next: Free time can eat you alive</a>
+  </footer>
+</section>
+
+<!-- TERCE -->
+<section id="terce" class="chapter" hidden>
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/terce.webp" alt="Woodcut: Adam digs up roots beside Death while Eve nurses a baby" loading="lazy">
+      <figcaption>Adam digs with Death beside him while Eve feeds the baby. <a href="https://clevelandart.org/art/1929.145">Hans Holbein, Adam Tilling the Ground, about 1526</a>.</figcaption>
+    </figure>
+    <div>
+      <p class="chapter-name">Terce</p>
+      <h2 tabindex="-1">Free time can eat you alive</h2>
+      <p>In the fourth century a man called Evagrius went to live as a monk in the Egyptian desert. He had no boss, no bills and nobody bothering him, which is roughly what most of us say we want. He found that it nearly drove people mad.</p>
+      <p>He wrote a description of it. From about ten in the morning the sun seems to stop moving, and the day feels fifty hours long. The monk keeps looking out of the window. He goes outside to see how long it is until dinner. He starts to hate the place, and his work, and he decides that nobody there really likes him. Then it comes to him that he’d do much better if he lived somewhere else. Evagrius had met plenty of temptations by then, and he called this one the worst of the lot.</p>
+    </div>
+  </header>
+
+  <div class="page">
+    <blockquote class="lead-quote">
+      <p>“Those mini-fish coming from there and cruising around, relaxed and unhurried, are fish at leisure.” … “You are not a fish; from whence do you know the leisure of fish?”</p>
+      <footer>
+        Zhuangzi and his friend Hui Shi, on a bridge. <a href="https://plato.stanford.edu/entries/zhuangzi/">Quoted in the Stanford Encyclopedia</a>
+        <p>Zhuangzi and Hui Shi were friends, and they spent their free time arguing about things like this.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <div class="page columns">
+    <div>
+      <h3>The fifty-hour day</h3>
+      <p>If you’ve ever lost a day to your phone, you’ve met his demon. You didn’t rest. You’d have got up feeling better if you had. You stood at a window for nine hours, waiting for something to come down the road and make you want to live your life.</p>
+      <p>We talk as if the job is what stops us living as we’d like. For a great many people it’s the only thing getting them out of bed, and when it goes they don’t take up painting. They sleep late, pick up the phone, hate themselves for it, and pick up the phone. Don’t call that laziness. Some of the cleverest people alive are paid to keep you at that window, and you’re up against them in your dressing gown with no plan for Thursday.</p>
+    </div>
+    <div>
+      <h3>Put three kinds of work in your week</h3>
+      <p>So build a week, and build it as if somebody were trying to take it from you, because they are. Hannah Arendt sorted what human beings do into three kinds. We keep ourselves alive, by cooking and washing and cleaning, and it’s never finished. We make things that will still be standing when we’ve gone. And we come together with other people to begin something, out loud, with no idea how it will end.</p>
+      <p>She thought modern life had fed the second and the third to the first. You’ll know what she meant if your days go on clearing things away so that they can fill up again.</p>
+      <p>The week below belongs to somebody who has lost. Take it back for them, hour by hour. Get all three kinds into most of the days, and defend the rest as hard as the work. Rest is a nap, a river, a long bath. The phone has never once been rest.</p>
+    </div>
+  </div>
+
+  <div class="exercise">
+    <div class="page">
+      <h3>A week</h3>
+      <p>Pick a pattern, then tap the hours you want to change or drag across them.</p>
+      <div class="row brushes" role="group" aria-label="Kinds of time"></div>
+      <div class="exercise-columns">
+        <div>
+          <div class="week"></div>
+          <button name="resetWeek">Start the week again</button>
+        </div>
+        <div>
+          <h3>And the candles?</h3>
+          <ul class="list needs" aria-live="polite"></ul>
+          <p class="summary"></p>
+          <p class="small">These numbers are only guesses. Trust your own judgement over them.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>How to keep a week from falling apart</h3>
+    <ol class="steps">
+      <li>Get up and eat at the same times every day. If you only keep one rule, keep this one.</li>
+      <li>Do the hard thing first. By mid-afternoon you’ll have thought of a reason not to.</li>
+      <li>Make fixed plans with named people. At work you met people without trying. That’s over, and if you wait to feel sociable you’ll see nobody for weeks.</li>
+      <li>Charge your phone in a room you don’t like sitting in.</li>
+    </ol>
+  </div>
+
+  <div class="page">
+    <h3>On the other hand</h3>
+    <p>Arendt took much of this from ancient Athens, where men were free to argue in the square because women and slaves were at home cooking their dinner. If your new week looks glorious, go and see who’s paying for it in the kitchen.</p>
+  </div>
+
+  <div class="page quotes">
+    <blockquote>
+      <p>… in carrying out deliberately and faithfully the hundred little purposes which every man’s genius must have suggested to him.</p>
+      <footer>
+        Henry David Thoreau, Wild Fruits. <a href="https://plato.stanford.edu/entries/thoreau/">Quoted in the Stanford Encyclopedia</a>
+        <p>Thoreau says this is how we ought to be spending much of our time.</p>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>Labor is judged by its ability to sustain human life … work is judged by its ability to build and maintain a world fit for human use, and action is judged by its ability to disclose the identity of the agent.</p>
+      <footer>
+        <a href="https://plato.stanford.edu/entries/arendt/">Stanford Encyclopedia, Hannah Arendt</a>
+      </footer>
+    </blockquote>
+  </div>
+
+  <footer class="page row">
+    <a class="button primary" href="#sext">Next: Be bad at something</a>
+  </footer>
+</section>
+
+<!-- SEXT -->
+<section id="sext" class="chapter" hidden>
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/sext.webp" alt="Woodcut: two men use a frame, a string and a weight to plot the outline of a lute" loading="lazy">
+      <figcaption>Two men use a device to draw a perfect lute. Neither of them is playing it. <a href="https://commons.wikimedia.org/wiki/File:The_Draughtsman_of_the_Lute_MET_DP816495.jpg">Albrecht Dürer, Man Drawing a Lute, 1525</a>.</figcaption>
+    </figure>
+    <div>
+      <p class="chapter-name">Sext</p>
+      <h2 tabindex="-1">Be bad at something</h2>
+      <p>On 11 May 1997, in New York, Garry Kasparov resigned after nineteen moves. He was the world chess champion, and he’d just lost a match to a computer. The last game took less than an hour. He said afterwards that he’d lost his fighting spirit.</p>
+      <p>That should have been the end of chess. No human was ever going to be the best at it again, and today a phone can beat anyone alive. Yet in 2025 a single chess website passed two hundred million members. All of those people know that the machine would beat them, and they play anyway.</p>
+    </div>
+  </header>
+
+  <div class="page">
+    <blockquote class="lead-quote">
+      <p>The question is not who will hit the ring, but who will make the best runs at it.</p>
+      <footer>
+        Michel de Montaigne, Essays. <a href="https://plato.stanford.edu/entries/montaigne/">Quoted in the Stanford Encyclopedia</a>
+        <p>He’s writing about a sport in which you ride at a hanging ring with a lance.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <div class="page columns">
+    <div>
+      <h3>Would you do it if nobody paid?</h3>
+      <p>Those people understand something that a lot of successful professionals don’t. The philosopher Alasdair MacIntyre explains it with a child who’s learning chess. You bribe the child with sweets to play, and as long as the child is playing for sweets, cheating makes perfect sense. If all goes well, there comes a day when the child wants to play well for its own sake. Cheating is useless then, because it would get you the win and spoil the thing you came for.</p>
+      <p>A salary is an enormous bag of sweets. After twenty years of it you may honestly have no idea whether you like your work. That’s why it’s so bitter when a machine learns to do it. The sweets stop, and you look down at the board and find that you never cared about the game.</p>
+    </div>
+    <div>
+      <h3>Choose something and stay bad at it for a while</h3>
+      <p>You need one thing in your life that you’d go on doing if a machine did it better, nobody paid you and nobody ever found out. The last of those is the hard one. We’ve been trained to hold up everything we love to be marked by strangers, until a walk in the woods feels wasted without a photograph of it.</p>
+      <p>Let it be hard enough to last you ten years, and cheap enough that nobody can take it away. You’ll be terrible at it. Be terrible at it. Sing flat, burn the loaf, lose to a nine-year-old. No employer gave you this, and a machine that does it better has no more to do with you than a fast car has to do with somebody out for a run.</p>
+      <p>Put the things you do through the three questions below, and don’t be kind about it.</p>
+    </div>
+  </div>
+
+  <div class="exercise">
+    <div class="page">
+      <h3>Three questions</h3>
+      <p>Which of these would you still do? The first few are only examples, so take them out and put in your own.</p>
+      <ul class="list checklist"></ul>
+      <form class="row">
+        <label>Something you do <input type="text" name="newItem" maxlength="50"></label>
+        <button class="primary">Add it</button>
+      </form>
+      <p class="result" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>How to begin</h3>
+    <ol class="steps">
+      <li>Pick one. If you pick four, you’ll use each of them as an excuse to avoid the others.</li>
+      <li>Ask somebody who’s good at it what to learn first. They’ll save you months.</li>
+      <li>Do twenty minutes a day. You can’t make up for a lost week on a Sunday.</li>
+      <li>Leave the guitar, or the paints, or the running shoes where you’ll trip over them.</li>
+      <li>After a month or two you’ll notice how bad you are. That means your taste has improved, and your hands will take longer to catch up. Most people quit at this point.</li>
+    </ol>
+  </div>
+
+  <div class="page">
+    <h3>On the other hand</h3>
+    <p>Susan Wolf would say that loving something isn’t enough, and that it also has to deserve it. Somebody could give thirty years to a perfect collection of beer mats and die happy, and she’d still say that something had been missed. You don’t have to agree with her. But ten years of your life are going into this, and you should be able to say why.</p>
+  </div>
+
+  <div class="page quotes">
+    <blockquote>
+      <p>Playing a game is the voluntary attempt to overcome unnecessary obstacles.</p>
+      <footer>
+        Bernard Suits, The Grasshopper. <a href="https://plato.stanford.edu/entries/sport/">Quoted in the Stanford Encyclopedia</a>
+        <p>In golf, for example, it would be much easier to carry the ball to the hole.</p>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>We cannot hire others to sunbathe for us or enjoy a musical performance for us …</p>
+      <footer>
+        <a href="https://plato.stanford.edu/entries/work-labor/">Stanford Encyclopedia, Work and Labor</a>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>The struggle itself toward the heights is enough to fill a man’s heart. One must imagine Sisyphus happy.</p>
+      <footer>
+        Albert Camus, The Myth of Sisyphus. <a href="https://plato.stanford.edu/entries/camus/">Quoted in the Stanford Encyclopedia</a>
+        <p>The gods punished Sisyphus by making him push a boulder uphill for ever.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <footer class="page row">
+    <a class="button primary" href="#none">Next: Twenty-three million applicants</a>
+  </footer>
+</section>
+
+<!-- NONE -->
+<section id="none" class="chapter" hidden>
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/none.webp" alt="Woodcut: a packed crowd of knights on horseback crash together with lances while onlookers watch" loading="lazy">
+      <figcaption>Knights crash into each other at a tournament, packed so close that few of them can move. <a href="https://clevelandart.org/art/1927.204">Lucas Cranach the Elder, The Tournament with Lances, 1509</a>.</figcaption>
+    </figure>
+    <div>
+      <p class="chapter-name">None</p>
+      <h2 tabindex="-1">Twenty-three million applicants</h2>
+      <p>In 2018 Indian Railways advertised about 90,000 jobs. Many of them were for helpers and track maintainers, which means hard work outdoors in the heat. More than twenty-three million people applied.</p>
+      <p>That’s about 255 people for every job. Now imagine you’re one of them, and you do what everybody tells you to do. You study harder. You take a course, and you get up at five to practise the test. Perhaps it works and you get in ahead of somebody else. There are still 90,000 jobs, and the person you beat goes home and starts getting up at four.</p>
+    </div>
+  </header>
+
+  <div class="page">
+    <blockquote class="lead-quote">
+      <p>A perpetual and restless desire of power after power, that ceases only in death.</p>
+      <footer>
+        Thomas Hobbes, on what drives people. <a href="https://plato.stanford.edu/entries/montaigne/">Quoted in the Stanford Encyclopedia</a>
+        <p>Hobbes thought that this was true of the whole human race.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <div class="page columns">
+    <div>
+      <h3>When everyone tries harder</h3>
+      <p>The economist Fred Hirsch described this in the 1970s with a crowd watching a parade. If you stand on tiptoe, you see better. When everybody stands on tiptoe, nobody sees any better than before and now their legs hurt.</p>
+      <p>Most career advice is advice about standing on tiptoe, and it comes from people who can see the parade. They believe that effort got them there, and they’re half right. They never hear from the millions who worked as hard and got nothing, because nobody invites those people to give a talk. With 255 people for every place, 254 will go home with nothing whatever they do. To tell them they should have believed in themselves is an obscenity.</p>
+    </div>
+    <div>
+      <h3>Know what you came for</h3>
+      <p>Suppose a hundred people want five places, so each of them has a one in twenty chance. Now they all put in a hundred extra hours. The chance is still one in twenty. Ten thousand hours of human life have gone into the ground to keep it there, and not one of those hours was spent with anybody’s children.</p>
+      <p>You’ll have to stand in some of these lines. You need to eat, and if there’s a decent job going then go and fight for it. But walk in knowing the amount you came for, and when you’ve got it, walk out. The people who are ruined by this came for a living and stayed for the ranking.</p>
+      <p>Ask of anything you’re chasing whether you’d still want it if everybody on your street had one. You’d want a dry house. You’d want a friend, and a healthy child. If you’d stop wanting the car, then it was never the car. You wanted to be looked at by the neighbours, who are standing at their own windows wanting the same from you.</p>
+    </div>
+  </div>
+
+  <div class="exercise">
+    <div class="page">
+      <h3>Revision</h3>
+      <p>Try to answer each question before you open it. You’ll remember far more that way than by reading the chapters again.</p>
+      <div class="questions">
+        <details>
+          <summary>How much do you need to find each month?</summary>
+          <p data-answer="gap"></p>
+        </details>
+        <details>
+          <summary>Epicurus could make a feast out of a pot of cheese. What did that protect him from?</summary>
+          <p>Anyone who might have threatened to take his comforts away. He needed so little that there wasn’t much to threaten.</p>
+        </details>
+        <details>
+          <summary>Which household skill did you say you’d learn first?</summary>
+          <p data-answer="skill"></p>
+        </details>
+        <details>
+          <summary>What are Hannah Arendt’s three kinds of activity?</summary>
+          <p>Keeping everyone alive, making things that last, and starting something in public with other people.</p>
+        </details>
+        <details>
+          <summary>What would you keep doing if nobody paid you, a machine did it better and nobody ever saw?</summary>
+          <p data-answer="practice"></p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>Before you apply for anything</h3>
+    <ol class="steps">
+      <li>Find out how many others are applying. Most people never check, and they blame themselves when they lose.</li>
+      <li>Set a date or a number of tries, and tell someone what it is. When you get there you’ll want to try once more, and they can remind you what you said.</li>
+      <li>Tell people you know that you’re looking. Small jobs often go to a friend of a friend and are never advertised, so helping your neighbour move house may do more for you than another certificate.</li>
+    </ol>
+  </div>
+
+  <div class="page">
+    <h3>On the other hand</h3>
+    <p>This could be twisted into telling people to know their place. If you look at the people who own everything and feel angry, somebody will come along to tell you that it’s envy. Envy wants what they have. You can want none of it, not the house or the boat or the island, and still say that the way they got it was wrong. That’s a judgement, and you’re entitled to make it.</p>
+  </div>
+
+  <div class="page quotes">
+    <blockquote>
+      <p>It is a “rat race” in which everyone keeps the same relative position if everyone moves up by the same amount.</p>
+      <footer>
+        <a href="https://plato.stanford.edu/entries/markets/">Stanford Encyclopedia, Markets</a>
+        <p>This is the Encyclopedia’s account of the same problem.</p>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>It is a mark precisely of those desires that are neither natural nor necessary that they are hard to satisfy.</p>
+      <footer>
+        <a href="https://plato.stanford.edu/entries/epicurus/">Stanford Encyclopedia, Epicurus</a>
+        <p>Epicurus thought hunger was easy to satisfy, and that the wish to be admired never ended.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <footer class="page row">
+    <a class="button primary" href="#vespers">Next: The trouble with a kind landlord</a>
+  </footer>
+</section>
+
+<!-- VESPERS -->
+<section id="vespers" class="chapter" hidden>
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/vespers.webp" alt="Woodcut: a robed official talks to a rich man and turns his back on a poor man tugging his sleeve" loading="lazy">
+      <figcaption>An official listens to a rich man while a poor man pulls at his sleeve. <a href="https://clevelandart.org/art/1929.156">Hans Holbein, The Councillor, about 1526</a>.</figcaption>
+    </figure>
+    <div>
+      <p class="chapter-name">Vespers</p>
+      <h2 tabindex="-1">The trouble with a kind landlord</h2>
+      <p>In the 1880s George Pullman, who made railway carriages, built a town for his workers near Chicago. It had a park, a library and well-made houses, and visitors came to admire it. Pullman owned all of it, and he was proud of how well he looked after people.</p>
+      <p>In 1893 the economy crashed. He cut wages by something like a quarter and left the rents as they were. Some of the workers who complained were dismissed. In May 1894 the rest went on strike, and it ended with the government sending in troops.</p>
+      <p>Jane Addams was living in Chicago at the time, and she compared him to King Lear, an old man who has been generous and can’t understand why nobody’s grateful. He had been generous. Every good thing in that town was his to give, and when business went bad he took it back.</p>
+    </div>
+  </header>
+
+  <div class="page">
+    <blockquote class="lead-quote">
+      <p>Look others in the eye without reason for the fear or deference that a power of interference might inspire.</p>
+      <footer>
+        Philip Pettit, On the People’s Terms. <a href="https://plato.stanford.edu/entries/domination/">Quoted in the Stanford Encyclopedia</a>
+        <p>This is his test of whether you’re free.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <div class="page columns">
+    <div>
+      <h3>Kindness can be withdrawn</h3>
+      <p>Nobody was a fool for taking one of those houses. They were better than most. But the same man paid the wages and collected the rent, so when he cut their pay, families ended up in debt to the person who’d cut it. They’d been living inside his good mood, and they didn’t know it until it ended.</p>
+      <p>Joseph Priestley saw the same problem in 1769 about Britain’s American colonies. London thought the colonists were whining, because the tax they paid was tiny. Priestley said the amount was beside the point. “By the same power, by which the people of England can compel them to pay one penny,” he wrote, “they may compel them to pay the last penny they have.”</p>
+      <p>Philosophers like Philip Pettit say that you’re unfree whenever somebody could interfere with you as they pleased, even if they never do. You’ve seen it happen in a room when a certain kind of boss walks in. He’s done nothing wrong. Everybody laughs a little too quickly, and nobody mentions the day off they need until they’ve had a look at his face. These are grown men and women, with children who think they’re afraid of nothing.</p>
+    </div>
+    <div>
+      <h3>Give fewer people that power</h3>
+      <p>You’re about to be offered a great deal of kindness by people who own things. There’ll be free services, easy terms, perhaps even free money. Take it if you need it, and feel no shame. But ask what you’d do if it stopped on Friday. If you’ve got no answer, you’re living in Pullman’s town, however nice the park is.</p>
+      <p>Write down the people and companies you depend on. Mark the ones that could drop you, the ones you couldn’t easily leave and the ones that never ask what you think. Leave out how nice they are. Pullman was nice.</p>
+      <p>Some of these holds you can break alone, with savings and somewhere else to go. The rest you can’t, and you were never meant to try it by yourself. One tenant who complains is a nuisance. Forty tenants on the same staircase are a power, and the landlord knows it before they do. Arendt thought that all power is made like this, by people acting together, and that it drains out of rulers on the day those people stop.</p>
+    </div>
+  </div>
+
+  <div class="exercise">
+    <div class="page">
+      <h3>Who has a hold on you?</h3>
+      <p>Put a cross by whatever’s true. Take people out and add your own.</p>
+      <ul class="list checklist"></ul>
+      <form class="row">
+        <label>Someone you depend on <input type="text" name="newItem" maxlength="40"></label>
+        <button class="primary">Add</button>
+      </form>
+      <p class="result" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>How to be harder to push around</h3>
+    <ol class="steps">
+      <li>Keep your own copies of your photos, documents and contacts. If a company can lock you out of your own life, it has too much of it.</li>
+      <li>Read your lease and your work contract this week. Find out how much notice you’d get, while it’s still only a matter of interest.</li>
+      <li>Set up a second source of income, even a tiny one. The first fifty pounds from somewhere else changes how you talk to your boss.</li>
+      <li>Join the union, the tenants’ group or the credit union. If there isn’t one, ask two neighbours whether they’d start one with you.</li>
+    </ol>
+  </div>
+
+  <div class="page">
+    <h3>On the other hand</h3>
+    <p>Some people take this too far. They trust nobody, owe nobody anything and grow old alone with a cellar full of tins. You’ll always depend on people, and you should want to. With a friend it runs both ways. Each of you could hurt the other, and every day you both decide against it. No company has ever been in that position with you.</p>
+  </div>
+
+  <div class="page quotes">
+    <blockquote>
+      <p>It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest.</p>
+      <footer>
+        Adam Smith, The Wealth of Nations. <a href="https://plato.stanford.edu/entries/markets/">Quoted in the Stanford Encyclopedia</a>
+        <p>He meant it as good news about trade. It’s also a reason not to rely on a company’s kindness.</p>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>Power springs up whenever people get together and act in concert …</p>
+      <footer>
+        Hannah Arendt, Crises of the Republic. <a href="https://plato.stanford.edu/entries/arendt/">Quoted in the Stanford Encyclopedia</a>
+      </footer>
+    </blockquote>
+  </div>
+
+  <footer class="page row">
+    <a class="button primary" href="#habit">Next: Whose words are you using?</a>
+  </footer>
+</section>
+
+<!-- HABIT -->
+<section id="habit" class="chapter" hidden>
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/habit.webp" alt="Woodcut: an old bearded man writes at a desk in a small room while a lion lies in front of him" loading="lazy">
+      <figcaption>St Jerome bends over his desk, writing by hand, with his lion asleep on the floor. <a href="https://clevelandart.org/art/1934.345">Albrecht Dürer, St Jerome in His Cell, 1511</a>.</figcaption>
+    </figure>
+    <div>
+      <p class="chapter-name">Habit</p>
+      <h2 tabindex="-1">Whose words are you using?</h2>
+      <p>A team of researchers went through more than 700,000 hours of podcasts to see how people talk when they aren’t reading from a script. After ChatGPT came out, some of its favourite words, such as “delve” and “meticulous”, suddenly became more common in ordinary conversation.</p>
+      <p>Then they ran an experiment on 496 people. A short chat with a chatbot was enough to get people using its words as if they were their own.</p>
+      <p>They’re only words, but they got in without knocking. If one conversation with a machine can put words in your mouth, think what gets put there by hearing every day, from everyone who’s doing well out of it, that this is progress and you’re standing in its way.</p>
+    </div>
+  </header>
+
+  <div class="page">
+    <blockquote class="lead-quote">
+      <p>He who lets the world, or his own portion of it, choose his plan of life for him has no need of any other faculty than the ape-like one of imitation.</p>
+      <footer>
+        John Stuart Mill, On Liberty. <a href="https://plato.stanford.edu/entries/mill-moral-political/">Quoted in the Stanford Encyclopedia</a>
+      </footer>
+    </blockquote>
+  </div>
+
+  <div class="page columns">
+    <div>
+      <h3>Coming round to whoever is above you</h3>
+      <p>In the 1500s Montaigne’s closest friend, Étienne de La Boétie, asked why millions of people obey one tyrant when they could easily refuse. He was writing about kings, but it’s true wherever a few people hand out the good jobs. He thought it worked like a rope. Five or six favourites do well out of the tyrant. Six hundred do well out of those six, and six thousand out of the six hundred, until half the country is hanging on to the rope, each of them afraid of losing some small thing.</p>
+      <p>You’ll see it with AI. A man whose own trade is being gutted will tell you how marvellous it is. He isn’t stupid. His boss may be in the room, or the last of his work may hang on it. And it’s so hard to be hurt by something you can’t stop that many people would sooner fall in love with it. The philosopher Jon Elster tells it as the old fable of the fox, who can’t reach the grapes and decides that he never wanted them.</p>
+      <p>Then his eyes change. If the winners deserved to win, the losers must have had it coming, and so the neighbour who was laid off should have adapted faster. Adam Smith, whom nobody could call an enemy of business, said that people foolishly and unjustly admire the rich and despise the poor. This man does both, and he’s getting poorer every year.</p>
+      <p>His friends hear it in his voice. They stop telling him when things are bad. He goes on praising people who will never learn his name, in phrases he picked up from their machine, and at his own table nobody quite knows how to talk to him any more.</p>
+    </div>
+    <div>
+      <h3>Anger, and what it eats</h3>
+      <p>If you’re angry, good. You’ve noticed something. But watch what the anger lives on. You read about it every day. Soon it’s all you talk about, and then it’s choosing your friends, and one morning you find you’d be lost if somebody put the thing right, because you’ve let the injury become your name.</p>
+      <p>By then the machine is running you as surely as it runs the man who sells it. You wake up to it and you go to bed with it. Its owners won’t feel a thing, and your children will grow up in a house where it was always on.</p>
+      <p>Like a motorway somebody built past your house, it will roar all night whether you hate it or not. Other people get where they’re going and you get the noise. Say so. Fight the next one with everything you’ve got. Take the road yourself on the night your child has to get to the hospital, and owe nobody an explanation. Then shut the window and go back to the table, where your own people are talking.</p>
+      <p>And talk to them in your own voice. A chatbot praises every question and agrees with everyone, and it can afford to, because it has no neighbours. You’ll see yours in the morning. Say what you think, in the words you grew up with. Say “I don’t know” when you don’t. Tell a friend they’re wrong, and stay for dinner.</p>
+    </div>
+  </div>
+
+  <div class="exercise">
+    <div class="page">
+      <h3>Who you are without it</h3>
+      <p>Finish these three without mentioning your job, what you’ve lost, or any kind of machine.</p>
+      <div class="self">
+        <label>Long before any of this, I was somebody who… <textarea rows="2" maxlength="200"></textarea></label>
+        <label>People come to me when… <textarea rows="2" maxlength="200"></textarea></label>
+        <label>Even if there’s a quicker way, I’ll go on… <textarea rows="2" maxlength="200"></textarea></label>
+      </div>
+      <p class="result" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>When it comes up</h3>
+    <div class="questions">
+      <details>
+        <summary>A friend tells you how much it’s done for them</summary>
+        <p>Believe them, because it probably has. You can be pleased for them and still say, “It cost me my work, so I see it differently.” Say it once, without a speech, and then ask about their children.</p>
+      </details>
+      <details>
+        <summary>Somebody who’s losing by it tells you it’s wonderful</summary>
+        <p>Leave the argument alone and ask how work’s going. People change their minds around friends who didn’t make them feel stupid. If their job goes too, they’ll need somebody to ring, and you want them to be able to ring you.</p>
+      </details>
+      <details>
+        <summary>You’re made to use it, at work or to fill in a form</summary>
+        <p>Use it, finish the task and go home. Doing what you have to do isn’t a betrayal of anybody. Just don’t pretend to love it, because the next thing you’ll be asked to do is say so to somebody who’s about to be let go.</p>
+      </details>
+      <details>
+        <summary>It would really help you with something</summary>
+        <p>Decide it the way you’d decide about any tool. Who gets the benefit? What are you handing over? Is there a skill you’d lose and want back? If you use it, you don’t have to defend it, and if you don’t, you don’t have to tell everyone.</p>
+      </details>
+      <details>
+        <summary>You hear yourself defending it</summary>
+        <p>Ask what it would cost you to say the opposite out loud. If the answer is your wages, that’s a good reason to keep quiet at work. It isn’t a reason to believe it.</p>
+      </details>
+      <details>
+        <summary>You’ve been furious about it for weeks</summary>
+        <p>Pick one thing to do, such as going to a union meeting or writing to somebody who has a vote on it, and give it one evening a week. Stay away from the news about it for the other six. Your anger does nothing to the owners while you’re sitting on the sofa with it.</p>
+      </details>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>On the other hand</h3>
+    <p>There’s a good case for making an identity out of an injury. Unions and tenants’ groups started when people looked at each other and said, “This is being done to us.” And when people are told to be calm and practical, it’s often by somebody who’d like them to go away. So don’t go away. Find the others, say “us”, and mean it. Then go home and dig the garden and teach your daughter to swim, because those are the things you were fighting for.</p>
+  </div>
+
+  <div class="page quotes">
+    <blockquote>
+      <p>… nature may lead people, foolishly and unjustly, to admire the rich and despise the poor.</p>
+      <footer>
+        <a href="https://plato.stanford.edu/entries/smith-moral-political/">Stanford Encyclopedia, Adam Smith’s Moral and Political Philosophy</a>
+        <p>This is the Encyclopedia’s summary of what worried him.</p>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>… forced smile which we put on in company where we do not feel at ease in answer to conversation which does not interest us.</p>
+      <footer>
+        Ralph Waldo Emerson, Self-Reliance. <a href="https://plato.stanford.edu/entries/emerson/">Quoted in the Stanford Encyclopedia</a>
+        <p>Emerson counted this as a way of giving yourself up. He also disliked what he called “the foolish face of praise”.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <footer class="page row">
+    <a class="button primary" href="#examen">Next: Your mother or the war</a>
+  </footer>
+</section>
+
+<!-- EXAMEN -->
+<section id="examen" class="chapter" hidden>
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/examen.webp" alt="Woodcut: Christ raises a hand in farewell while his mother kneels, held up by another woman, with a walled town behind" loading="lazy">
+      <figcaption>A son tells his mother that he’s leaving. She has sunk to the ground, and another woman is holding her up. <a href="https://clevelandart.org/art/1959.99.17">Albrecht Dürer, Christ Taking Leave of His Mother, about 1504</a>.</figcaption>
+    </figure>
+    <div>
+      <p class="chapter-name">Examen</p>
+      <h2 tabindex="-1">Your mother or the war</h2>
+      <p>During the Second World War a student came to Jean-Paul Sartre for advice. The Germans had killed his older brother in 1940, and he wanted to get to England, join the Free French and fight. But he lived alone with his mother. Her marriage had gone bad and her eldest son was dead, and he was the only thing keeping her going. If he left, and especially if he died, it would destroy her.</p>
+      <p>He was choosing between two good things and he could only have one. If he stayed, he’d help one person and could be sure it was working. If he went, he might help a whole country, or he might spend the war in an office filling in forms.</p>
+      <p>Sartre’s advice was “You are free, therefore choose.”</p>
+    </div>
+  </header>
+
+  <div class="page">
+    <blockquote class="lead-quote">
+      <p>There are no excuses behind us nor justifications before us.</p>
+      <footer>
+        Jean-Paul Sartre, Existentialism Is a Humanism. <a href="https://plato.stanford.edu/entries/existentialism/">Quoted in the Stanford Encyclopedia</a>
+        <p>This comes from the same lecture as the story about the student.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <div class="page columns">
+    <div>
+      <h3>Everybody values everything</h3>
+      <p>If somebody hands you a list of values and asks which of them matter to you, you’ll tick family, honesty, freedom and kindness, and so will nearly everybody else. That’s the trouble with most of the tests online. You say yes to everything and get told you’re a caring person who loves adventure.</p>
+      <p>You find out what you value when two of those things want opposite answers. The psychologist Milton Rokeach built his survey around that. He gave people eighteen values and made them put the whole lot in order, so that something had to come last. It’s uncomfortable to do. Putting safety above freedom, or your work above your friends, feels like owning up to something.</p>
+      <p>Sartre went further. He said the student couldn’t find out how much he loved his mother by looking into his heart, because the only proof would be to have stayed with her. That’s hard to hear, and it goes for you as well. Say what matters most to you, and then say what it has cost you. If it has never cost you anything, you’ve only been admiring it from across the street.</p>
+    </div>
+    <div>
+      <h3>Look at one question through each value in turn</h3>
+      <p>So choose five values out of twelve, and then give them up, one at a time, until a single one is left. You’ll hate it. You make these choices every week already, when you answer the phone at dinner or take the extra shift. Here you’ll have to watch yourself do it.</p>
+      <p>Then take a real decision and look at it through each of your five, starting from the top, the way an optician drops one lens after another in front of your eye. The highest one that gives you a clear yes or no decides it. Any below it that disagree are telling you what it will cost. A list of pros and cons can’t do this. It counts everything the same, and ten small conveniences will outvote your children.</p>
+      <p>If the answer turns your stomach, trust your stomach. Your order is wrong, and you’ve found out before you sold the house.</p>
+    </div>
+  </div>
+
+  <div class="exercise">
+    <div class="page">
+      <div data-step="choose">
+        <h3>Choose five</h3>
+        <p>Which five would you be sorriest to live without? You can’t have a sixth.</p>
+        <ul class="list two-column-list"></ul>
+        <div class="row">
+          <button class="primary" name="startOrdering">Put them in order</button>
+          <span class="small" data-count aria-live="polite"></span>
+        </div>
+      </div>
+      <div data-step="giveUp">
+        <h3>Now give one up</h3>
+        <p>Life has got harder and you can only keep <span data-keep></span> of these. Which one goes?</p>
+        <ul class="list"></ul>
+        <div class="row">
+          <span class="small" data-given-up></span>
+          <button class="plain" name="undo"></button>
+        </div>
+      </div>
+      <div data-step="ask">
+        <div class="exercise-columns">
+          <div>
+            <h3>Your order</h3>
+            <p>For the first three, write down the last thing you gave up for it. If you can’t think of anything, ask whether it belongs that high.</p>
+            <ol class="list ranking" data-order></ol>
+            <div class="row">
+              <button class="plain" name="undo">Put the last one back</button>
+              <button class="plain" name="startAgain">Start again</button>
+            </div>
+          </div>
+          <div>
+            <h3>A question to try it on</h3>
+            <div data-questions></div>
+            <input type="text" name="ownQuestion" maxlength="120" aria-label="Your own yes or no question">
+          </div>
+        </div>
+        <h3 data-question></h3>
+        <p>Start at the top. Answer yes or no, or leave it blank if that value has nothing to say.</p>
+        <ol class="list ranking" data-answers></ol>
+        <p class="result" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>What to do with your order</h3>
+    <ol class="steps">
+      <li>Ask the person you live with to do it separately, then compare. Many arguments about money turn out to be about this.</li>
+      <li>Check it against last month. Go through your bank statement and your calendar and work out which value they’d put first.</li>
+      <li>Do it again after anything big, such as a birth, a death or a lost job. The order can change, and there’s nothing dishonest about that.</li>
+    </ol>
+  </div>
+
+  <div class="page">
+    <h3>On the other hand</h3>
+    <p>Elizabeth Anderson would object to all of this. She thinks it’s a mistake to put the things we care about on one scale, because we owe different things to a mother, a friend and a cause, and the job is to give each of them its due. She has a point. A strict order can go badly wrong, since it lets a tiny gain at the top beat a disaster lower down. Use yours to get your thinking started, and ignore it if it ever tells you to do something cruel.</p>
+  </div>
+
+  <div class="page quotes">
+    <blockquote>
+      <p>… choices concerning those goods or their continued existence do not generally require that we rank their values on a common scale and choose the more valuable good; they require that we give each good its due</p>
+      <footer>
+        Elizabeth Anderson. <a href="https://plato.stanford.edu/entries/value-pluralism/">Quoted in the Stanford Encyclopedia</a>
+        <p>This is her case against exercises like the one above.</p>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>The greater part of what my neighbors call good I believe in my soul to be bad.</p>
+      <footer>
+        Henry David Thoreau, Walden. <a href="https://plato.stanford.edu/entries/thoreau/">Quoted in the Stanford Encyclopedia</a>
+        <p>It’s worth asking which of your five you chose, and which you were handed.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <footer class="page row">
+    <a class="button primary" href="#compline">Next: They tried to poison the abbot</a>
+  </footer>
+</section>
+
+<!-- COMPLINE -->
+<section id="compline" class="chapter" hidden>
+  <header class="page opening">
+    <figure class="picture">
+      <img src="img/compline.webp" alt="Woodcut: a crowded supper table under a vaulted ceiling" loading="lazy">
+      <figcaption>The Last Supper, with everyone crowded round one table. <a href="https://clevelandart.org/art/1926.112">Albrecht Dürer, The Last Supper, 1510</a>.</figcaption>
+    </figure>
+    <div>
+      <p class="chapter-name">Compline</p>
+      <h2 tabindex="-1">They tried to poison the abbot</h2>
+      <p>About fifteen hundred years ago some monks in Italy lost their abbot and asked a hermit called Benedict to take over. He warned them that they wouldn’t like how he did things. They insisted. He came, he was strict with them, and they put poison in his wine.</p>
+      <p>The story, as Pope Gregory told it, is that Benedict blessed the glass and it shattered. He forgave them, told them to find somebody more to their taste, and went back to living alone.</p>
+      <p>Later he tried again with other monks, and he wrote down a set of rules for living together. Monks still live by them, and they’re surprisingly gentle. He allows them wine, and admits that he’s uneasy about deciding how much another man should drink. He tells them to take off their knives before bed so they don’t cut themselves in their sleep.</p>
+    </div>
+  </header>
+
+  <div class="page">
+    <blockquote class="lead-quote">
+      <p>Friendship goes dancing round the world, announcing to all of us to wake up to happiness.</p>
+      <footer>
+        Epicurus, Vatican Sayings. <a href="https://plato.stanford.edu/entries/epicurus/">Quoted in the Stanford Encyclopedia</a>
+      </footer>
+    </blockquote>
+  </div>
+
+  <div class="page columns">
+    <div>
+      <h3>Rules for tired people</h3>
+      <p>You’ve made big promises to yourself before. They get made at midnight by somebody on fire, and they have to be kept on a wet Tuesday by somebody who isn’t. Willpower was supposed to cover the distance, and it never has.</p>
+      <p>Benedict had no illusions about people. Some of them had tried to kill him. His rules take it for granted that everyone will be tired, late, greedy and sick of the sight of each other, and they say when to get up anyway. Nobody has to feel holy. The bell goes, and a houseful of people who’d rather be asleep get out of bed together, as they’ve been doing for fifteen hundred years.</p>
+    </div>
+    <div>
+      <h3>Write your own</h3>
+      <p>The page below is the first draft of a rule for your own house, made out of what you’ve said in the other chapters. Go at it. Change every word that doesn’t sound like you, and strike out anything you already know you won’t do. Three rules you keep are worth more than a page of them that you feel guilty about.</p>
+      <p>Start with the three names. Everything here is easier with other people and close to impossible alone. Epicurus thought about happiness all his life, and he put friendship above everything else on the list. Ask them to dinner. Don’t wait until the house is tidy or the news is better.</p>
+      <p>Nobody knows how the next twenty years will go, and the people who sound surest are usually selling something. But who eats at your table is up to you. So is what your hands know how to do, and how little you can be threatened with, and whose voice comes out when you open your mouth. The people who own the machines have no say in any of it.</p>
+    </div>
+  </div>
+
+  <div class="exercise">
+    <div class="page">
+      <div class="no-print">
+        <h3>Who will you invite to dinner?</h3>
+        <p>Three names will do. They stay on this device and aren’t sent anywhere.</p>
+        <div class="guests">
+          <input type="text" maxlength="40" aria-label="Person 1">
+          <input type="text" maxlength="40" aria-label="Person 2">
+          <input type="text" maxlength="40" aria-label="Person 3">
+        </div>
+      </div>
+      <h3>My rules</h3>
+      <ul class="list rules"></ul>
+    </div>
+  </div>
+
+  <div class="page">
+    <h3>How to make it stick</h3>
+    <ol class="steps">
+      <li>Print it and put it somewhere you’ll see it every day, such as next to the kettle.</li>
+      <li>Read it on Sundays with the people you live with. If you’ve broken the same rule three weeks in a row, change the rule.</li>
+      <li>Start with the easiest one, tomorrow.</li>
+      <li>If you’ve been sleeping badly or feeling hopeless for weeks, see a doctor and tell a friend. This is common, it can be treated, and a list of rules won’t fix it.</li>
+    </ol>
+  </div>
+
+  <div class="page">
+    <h3>On the other hand</h3>
+    <p>Dinner with your friends won’t change who owns the machines, and anybody who tells you it will is lying to you. But the people who’ve sat in each other’s kitchens are the ones who lend each other money, start unions and stand on the stairs when somebody’s being evicted. That’s where it has always begun, with somebody putting on a bigger pan.</p>
+  </div>
+
+  <div class="page quotes">
+    <blockquote>
+      <p>It is better that two should be together than one; for they have the advantage of their society. If one fall he shall be supported by the other.</p>
+      <footer>
+        Ecclesiastes. <a href="https://plato.stanford.edu/entries/solidarity/">Quoted in the Stanford Encyclopedia</a>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>To feel one’s ties to a land, one’s love for certain men, to know there is always a place where the heart can find rest—these are already many certainties for one man’s life.</p>
+      <footer>
+        Albert Camus, Nuptials. <a href="https://plato.stanford.edu/entries/camus/">Quoted in the Stanford Encyclopedia</a>
+      </footer>
+    </blockquote>
+    <blockquote>
+      <p>Many philosophers hold that hope, properly understood, is independent of probability assessments.</p>
+      <footer>
+        <a href="https://plato.stanford.edu/entries/hope/">Stanford Encyclopedia, Hope</a>
+        <p>You can hope for something without thinking it’s likely.</p>
+      </footer>
+    </blockquote>
+  </div>
+
+  <footer class="page row">
+    <button class="primary" name="print">Print my rules</button>
+    <button class="plain" name="clear">Clear my answers</button>
+  </footer>
+</section>
+
+</main>
+</body>
+</html>

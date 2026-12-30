@@ -1,0 +1,326 @@
+/* The navigation and the parts every chapter shares. */
+
+/* ---------- Navigation: chapters along the arc of a day ---------- */
+
+.hours {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: 112px;
+  overflow: hidden;
+  background: var(--paper);
+  border-bottom: 1px solid var(--ink);
+  font: 500 16px/1 var(--sans);
+  transition: background 0.7s;
+
+  svg {
+    position: absolute;
+    width: 100%;
+    height: 92px;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 1.5;
+  }
+
+  path {
+    vector-effect: non-scaling-stroke;
+  }
+
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  /* The same curve as the path in index.html: --t runs from -1 to 1. */
+  li {
+    --t: calc((var(--n) - 5) / 5);
+    position: absolute;
+    left: calc(6% + 8.8% * var(--n));
+    top: calc(18px + 26px * var(--t) * var(--t));
+    translate: -50%;
+  }
+
+  li a {
+    display: block;
+    min-width: 28px;
+    padding: 18px 6px 6px;
+  }
+
+  li a::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--ink);
+    translate: -50% -50%;
+    transition: 0.4s;
+  }
+
+  li a[aria-current] {
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  li a[aria-current]::before {
+    width: 24px;
+    height: 24px;
+    background: var(--accent);
+  }
+
+  li a:focus-visible {
+    outline-offset: -3px;
+  }
+
+  .home {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    padding: 8px 12px;
+    translate: -50%;
+    font: 500 23px/1.1 var(--blackletter);
+    white-space: nowrap;
+  }
+
+  .home[aria-current] {
+    display: none;
+  }
+}
+
+/* ---------- Chapters ---------- */
+
+.chapter {
+  scroll-margin-top: 112px;
+}
+
+/* A band of the page. Every part of a chapter sits in one. */
+.page {
+  max-width: 1240px;
+  margin: auto;
+  padding: clamp(16px, 2.2vw, 32px) max(5vw, 18px);
+}
+
+.columns,
+.opening,
+.exercise-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+}
+
+.opening {
+  grid-template-columns: 5fr 6fr;
+  align-items: center;
+}
+
+/* The picture changes sides from one chapter to the next. */
+.chapter:nth-of-type(even) .opening {
+  grid-template-columns: 6fr 5fr;
+
+  .picture {
+    order: 1;
+  }
+}
+
+.exercise-columns {
+  grid-template-columns: 7fr 5fr;
+  align-items: start;
+}
+
+.exercise {
+  margin-block: clamp(16px, 2.2vw, 32px);
+  padding-block: clamp(16px, 2.2vw, 32px);
+  background: var(--panel);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  align-items: center;
+}
+
+.chapter > footer {
+  padding-bottom: 72px;
+}
+
+.chapter-name {
+  margin-bottom: 8px;
+  color: var(--accent);
+  font: 500 30px/1 var(--blackletter);
+}
+
+.subtitle {
+  margin: 0.35em 0 1em;
+  font-size: 28px;
+  font-style: italic;
+}
+
+.picture {
+  margin: 0;
+
+  img {
+    display: block;
+    width: 100%;
+    mix-blend-mode: multiply;
+  }
+
+  figcaption {
+    margin-top: 10px;
+  }
+}
+
+.steps {
+  columns: 2;
+  column-gap: var(--gap);
+  margin: 14px 0 0;
+  padding-left: 1.4em;
+
+  li {
+    padding: 0 0 12px 6px;
+    break-inside: avoid;
+  }
+
+  li::marker {
+    color: var(--accent);
+    font-weight: 700;
+  }
+}
+
+/* ---------- Quotations ---------- */
+
+blockquote {
+  margin: 0 0 24px;
+  font-size: 23px;
+  font-style: italic;
+  line-height: 1.3;
+
+  p {
+    margin: 0 0 10px;
+  }
+}
+
+.lead-quote {
+  display: grid;
+  grid-template-columns: 8fr 4fr;
+  gap: 12px var(--gap);
+  align-items: end;
+  margin: 0;
+  padding-block: 24px;
+  border-block: 1px solid var(--ink);
+
+  > p {
+    margin: 0;
+    font-size: clamp(25px, 2.9vw, 38px);
+    line-height: 1.22;
+  }
+}
+
+.quotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: var(--gap);
+
+  blockquote {
+    padding-top: 16px;
+    border-top: 1px solid var(--ink);
+  }
+}
+
+/* ---------- Questions that open ---------- */
+
+.questions {
+  border-top: 2px solid var(--ink);
+
+  details {
+    border-bottom: 1px solid var(--ink);
+  }
+
+  summary {
+    padding: 14px 0;
+    font: 700 21px/1.35 var(--serif);
+    cursor: pointer;
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 10px 24px;
+    max-width: 860px;
+    margin: 0 0 22px;
+  }
+
+  dt {
+    font-weight: 700;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+/* ---------- Tablets and phones ---------- */
+
+@media (max-width: 860px) {
+  .columns,
+  .opening,
+  .exercise-columns,
+  .lead-quote,
+  .questions dl,
+  .chapter:nth-of-type(even) .opening {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .chapter:nth-of-type(even) .opening .picture {
+    order: 0;
+  }
+
+  .picture img {
+    width: auto;
+    max-width: 100%;
+    max-height: 42vh;
+  }
+
+  .steps {
+    columns: 1;
+  }
+
+  /* No room for the names, so only the dots show. */
+  .hours {
+    height: 92px;
+  }
+
+  .hours li a {
+    height: 34px;
+    margin-top: -12px;
+    padding: 0;
+    font-size: 0;
+  }
+}
+
+/* ---------- Print: only the rules ---------- */
+
+@media print {
+  body {
+    --paper: white;
+    --panel: white;
+    --accent: black;
+  }
+
+  .hours,
+  .no-print,
+  .chapter > :not(.exercise) {
+    display: none !important;
+  }
+}

@@ -1,0 +1,122 @@
+/* Colours, typefaces and plain text. */
+
+/* Each chapter changes --paper; everything else follows from it. */
+body {
+  --paper: #e6e3d8;
+  --panel: color-mix(in srgb, var(--paper), white 28%);
+  --ink: #16130f;
+  --accent: #96190f;
+  --faint-line: 1px solid color-mix(in srgb, var(--ink) 35%, transparent);
+
+  --blackletter: "Grenze Gotisch", Alegreya, serif;
+  --serif: Alegreya, Georgia, serif;
+  --sans: "Alegreya Sans", system-ui, sans-serif;
+
+  --gap: clamp(24px, 5vw, 76px);
+}
+
+[data-chapter="matins"] {
+  --paper: #a3adbd;
+  --accent: #6e0f0a;
+}
+[data-chapter="lauds"] {
+  --paper: #dccfca;
+}
+[data-chapter="prime"] {
+  --paper: #dcdec9;
+}
+[data-chapter="labours"] {
+  --paper: #c6d0bd;
+}
+[data-chapter="terce"] {
+  --paper: #ccd6da;
+}
+[data-chapter="sext"] {
+  --paper: #eae5d0;
+}
+[data-chapter="none"] {
+  --paper: #dacaae;
+}
+[data-chapter="vespers"] {
+  --paper: #cbb3ab;
+  --accent: #6e0f0a;
+}
+[data-chapter="habit"] {
+  --paper: #adbdb8;
+  --accent: #6e0f0a;
+}
+[data-chapter="examen"] {
+  --paper: #bdb1bb;
+  --accent: #6e0f0a;
+}
+[data-chapter="compline"] {
+  --paper: #9aa3b3;
+  --accent: #6e0f0a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 20px/1.5 var(--serif);
+  font-variant-numeric: lining-nums;
+  transition: background 0.7s;
+}
+
+h1,
+h2 {
+  margin: 0 0 0.4em;
+  font: 500 clamp(40px, 5vw, 66px) / 1.02 var(--blackletter);
+  text-wrap: balance;
+}
+
+h1 {
+  margin-bottom: 0;
+  font-size: clamp(46px, 7vw, 92px);
+}
+
+h3 {
+  margin: 0 0 0.4em;
+  font: 700 25px/1.2 var(--serif);
+}
+
+p {
+  max-width: 62ch;
+  margin: 0 0 0.9em;
+  text-wrap: pretty;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* Headings take focus when a chapter opens, so screen readers announce it. */
+[tabindex="-1"]:focus {
+  outline: none;
+}
+
+.small,
+figcaption,
+blockquote footer {
+  font: 16px/1.45 var(--sans);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
