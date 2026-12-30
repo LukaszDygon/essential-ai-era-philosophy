@@ -39,11 +39,12 @@ input[type=range]::-moz-range-track{height:14px;border-bottom:2px solid var(--i)
 input[type=range]::-webkit-slider-thumb{appearance:none;width:20px;height:24px;margin-top:-10px;border:0;border-radius:0;background:var(--a);clip-path:polygon(0 0,100% 0,100% 45%,50% 100%,0 45%)}
 input[type=range]::-moz-range-thumb{width:20px;height:24px;border:0;border-radius:0;background:var(--a);clip-path:polygon(0 0,100% 0,100% 45%,50% 100%,0 45%)}
 /* the arc of the day */
-#arc{position:sticky;top:0;z-index:5;height:92px;background:var(--g);color:var(--i);overflow:hidden;border-bottom:1px solid var(--i);transition:background .7s}
-#arc svg{position:absolute;inset:0;width:100%;height:100%}
+#arc{position:sticky;top:0;z-index:5;height:112px;background:var(--g);color:var(--i);overflow:hidden;border-bottom:1px solid var(--i);transition:background .7s}
+#arc svg{position:absolute;inset:0;width:100%;height:92px}
 #arc button{position:absolute;transform:translate(-50%,0);border:0;background:none;padding:20px 6px 0;min-height:52px;font-size:16px;font-weight:500;line-height:1}
 #arc button::before{content:"";position:absolute;left:50%;top:4px;width:9px;height:9px;margin-left:-5px;border-radius:50%;background:var(--i)}
 #arc button[aria-current]{font-weight:700;color:var(--a)}#arc button:focus-visible{outline-offset:-3px}
+#arc .home{left:50%;top:auto;bottom:0;min-height:40px;padding:6px 12px 8px;font:500 23px/1.1 "Grenze Gotisch",serif;white-space:nowrap}#arc .home::before{content:none}[data-h=cover] .home{display:none}
 #sun{position:absolute;width:24px;height:24px;margin:-4px 0 0 -12px;border-radius:50%;background:var(--a);transition:left .9s,top .9s;pointer-events:none}
 /* openings */
 .wrap{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
@@ -122,7 +123,7 @@ textarea{display:block;width:100%;resize:vertical;border:0;border-radius:0;color
 .seats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:8px 0 30px}
 @media(max-width:860px){.open,section:nth-of-type(even) .open,.two,.after{grid-template-columns:minmax(0,1fr)}section:nth-of-type(even) .open .pic{order:0}
 .pic img{max-width:460px;margin:auto}#cover .open{min-height:0}#lw .barn{order:-1}
-#arc{height:76px}#arc button{font-size:0;min-width:28px;padding-inline:2px}.sight>li{grid-template-columns:28px minmax(0,1fr)}.sight>li>*{grid-column:2}#arc button[aria-current]{font-size:16px}
+#arc{height:100px}#arc .home{font-size:21px}#arc button{font-size:0;min-width:28px;padding-inline:2px}.sight>li{grid-template-columns:28px minmax(0,1fr)}.sight>li>*{grid-column:2}#arc button[aria-current]{font-size:16px}
 #candles{grid-template-columns:repeat(3,minmax(0,1fr))}.stage{height:150px}.barn{position:static}
 #lw{grid-template-columns:minmax(0,1fr)}#labs>li{grid-template-columns:44px minmax(0,1fr)}.nums{grid-column:2}
 #acts>li,#holds>li{grid-template-columns:repeat(3,minmax(0,1fr))}#acts>li>:first-child,#acts>li>:last-child{grid-column:1/-1}
@@ -132,7 +133,7 @@ textarea{display:block;width:100%;resize:vertical;border:0;border-radius:0;color
 #labs label .small{display:block}
 @media(max-width:860px){#week,#week button{touch-action:pan-y}#week button{height:34px}}
 @media(max-width:600px){.pic img{width:auto;max-width:100%;max-height:42vh;margin:0}
-#arc{height:84px}#arc button[data-to=matins][aria-current]{transform:none;margin-left:-14px;padding-left:0}#arc button[data-to=matins][aria-current]::before{left:14px}#arc button[data-to=compline][aria-current]{transform:translate(-100%,0);margin-left:14px;padding-right:0}#arc button[data-to=compline][aria-current]::before{left:calc(100% - 14px)}
+#arc{height:100px}#arc .home{font-size:21px}#arc button[data-to=matins][aria-current]{transform:none;margin-left:-14px;padding-left:0}#arc button[data-to=matins][aria-current]::before{left:14px}#arc button[data-to=compline][aria-current]{transform:translate(-100%,0);margin-left:14px;padding-right:0}#arc button[data-to=compline][aria-current]::before{left:calc(100% - 14px)}
 #candles{grid-template-columns:minmax(0,1fr);gap:0;border-top:2px solid var(--i)}
 .candle{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:16px;text-align:left;padding:12px 0;border-bottom:1px solid #16130f55}.candle>*{grid-column:2}.candle .stage{grid-column:1;grid-row:1/5;height:auto;min-height:150px}.wax{height:36px}.candle span,.candle .tick span{min-height:0}
 .lens{columns:1}.ranks>li{grid-template-columns:28px minmax(0,1fr)}.ranks>li>*{grid-column:2}

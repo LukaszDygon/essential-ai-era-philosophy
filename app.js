@@ -37,7 +37,7 @@ HOURS.map((h,i)=>`<section id="${h.id}" hidden><div class="wrap open"><figure cl
 
 /* ---------- the arc ---------- */
 const N=HOURS.length-1, X=i=>6+i*88/N, Y=i=>{const t=(i-N/2)/(N/2);return 9+26*t*t};
-$('#arc').innerHTML=`<svg viewBox="0 0 100 92" preserveAspectRatio="none" aria-hidden="true"><path d="M0 ${Y(-.5)+9}${Array.from({length:46},(_,k)=>{const i=-.5+k*.2;return` L${X(i)} ${Y(i)+9}`}).join('')} L100 ${Y(N+.5)+9}" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg><div id="sun"></div>`+HOURS.map((h,i)=>`<button data-to="${h.id}" aria-label="${h.name}" style="left:${X(i)}%;top:${Y(i)}px">${h.name}</button>`).join('');
+$('#arc').innerHTML=`<svg viewBox="0 0 100 92" preserveAspectRatio="none" aria-hidden="true"><path d="M0 ${Y(-.5)+9}${Array.from({length:46},(_,k)=>{const i=-.5+k*.2;return` L${X(i)} ${Y(i)+9}`}).join('')} L100 ${Y(N+.5)+9}" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg><div id="sun"></div><button class="home" data-to="cover" aria-label="You don’t own the castle: back to the cover">You don’t own the castle</button>`+HOURS.map((h,i)=>`<button data-to="${h.id}" aria-label="${h.name}" style="left:${X(i)}%;top:${Y(i)}px">${h.name}</button>`).join('');
 const go=(id,focus)=>{const i=HOURS.findIndex(h=>h.id===id); if(i<0)id='cover';
  document.body.dataset.h=id; $$('main>section').forEach(s=>s.hidden=s.id!==id);
  $$('#arc button').forEach(b=>b.dataset.to===id?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
