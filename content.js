@@ -207,6 +207,33 @@ const HOURS = [
     ["Power springs up whenever people get together and act in concert …","Hannah Arendt, Crises of the Republic","arendt",""]]
 },
 {
+  id: "examen",
+  name: "Examen",
+  art: ["Albrecht Dürer, Christ Taking Leave of His Mother, about 1504","https://clevelandart.org/art/1959.99.17","A son tells his mother that he’s leaving. She has sunk to the ground, and another woman is holding her up."],
+  alt: "Woodcut: Christ raises a hand in farewell while his mother kneels, held up by another woman, with a walled town behind",
+  q: "Your mother or the war",
+  h1: "Everybody values everything",
+  h2: "Look at one question through each value in turn",
+  story: [
+    "During the Second World War a student came to Jean-Paul Sartre for advice. The Germans had killed his older brother in 1940, and he wanted to get to England, join the Free French and fight. But he lived alone with his mother. Her marriage had gone bad and her eldest son was dead, and he was the only thing keeping her going. If he left, and especially if he died, it would destroy her.",
+    "He was choosing between two good things and he could only have one. If he stayed, he’d help one person and could be sure it was working. If he went, he might help a whole country, or he might spend the war in an office filling in forms.",
+    "Sartre’s advice was “You are free, therefore choose.”"],
+  problem: [
+    "If somebody hands you a list of values and asks which of them matter to you, you’ll tick family, honesty, freedom and kindness, and so will nearly everybody else. That’s the trouble with most of the tests online. You say yes to everything and get told you’re a caring person who loves adventure.",
+    "You find out what you value when two of those things want opposite answers. The psychologist Milton Rokeach built his survey around that. He gave people eighteen values and made them put the whole lot in order, so that something had to come last. It’s uncomfortable to do. Putting safety above freedom, or your work above your friends, feels like owning up to something.",
+    "Sartre went further. He said the student couldn’t find out how much he loved his mother by looking into his heart, because the only proof would be to have stayed with her. So when you say that something matters most to you, ask what you’ve already given up for it. If nothing comes to mind, it may only be something you’d like to value."],
+  turn: [
+    "The exercise below asks you to choose five values out of twelve and then give them up one at a time. The last one left is your first. You should expect to dislike doing it.",
+    "After that, take a real decision and look at it through each of your five in turn, starting from the top, as if you were changing the lens in a pair of glasses. The highest one that gives you a clear yes or no decides it. Any below it that disagree are telling you what the decision will cost. A list of pros and cons can’t do this, because it counts everything the same, and ten small conveniences can outvote your children.",
+    "Sometimes the answer will make your stomach turn. Take that seriously. It probably means that your order is wrong, which is a useful thing to find out before you sell the house."],
+  steps: ["What to do with your order",["Ask the person you live with to do it separately, then compare. Many arguments about money turn out to be about this.","Check it against last month. Go through your bank statement and your calendar and work out which value they’d put first.","Do it again after anything big, such as a birth, a death or a lost job. The order can change, and there’s nothing dishonest about that."]],
+  against: "Elizabeth Anderson would object to all of this. She thinks it’s a mistake to put the things we care about on one scale, because we owe different things to a mother, a friend and a cause, and the job is to give each of them its due. She has a point. A strict order can go badly wrong, since it lets a tiny gain at the top beat a disaster lower down. Use yours to get your thinking started, and ignore it if it ever tells you to do something cruel.",
+  voices: [
+    ["There are no excuses behind us nor justifications before us.","Jean-Paul Sartre, Existentialism Is a Humanism","existentialism","This comes from the same lecture as the story about the student."],
+    ["… choices concerning those goods or their continued existence do not generally require that we rank their values on a common scale and choose the more valuable good; they require that we give each good its due","Elizabeth Anderson","value-pluralism","This is her case against exercises like the one above."],
+    ["The greater part of what my neighbors call good I believe in my soul to be bad.","Henry David Thoreau, Walden","thoreau","It’s worth asking which of your five you chose, and which you were handed."]]
+},
+{
   id: "compline",
   name: "Compline",
   art: ["Albrecht Dürer, The Last Supper, 1510","https://clevelandart.org/art/1926.112","The Last Supper, with everyone crowded round one table."],
@@ -222,7 +249,7 @@ const HOURS = [
     "You’ve probably made big promises to yourself before. They tend to get made late at night, by somebody who feels inspired, and they have to be kept on a wet Tuesday by somebody who doesn’t. The person making the promise always thinks willpower will cover the gap, and it never does.",
     "Benedict’s rules assume that people will be tired, late, greedy and annoyed with each other. They say when to get up, when to eat and what to do about the man who oversleeps. Because it’s written down, nobody has to feel like doing it. That’s a much lower bar than being a good person every day, and you can actually get over it."],
   turn: [
-    "The page below is a first draft of rules for your own house, put together from your answers in the other chapters. Some of it will be wrong. Change the words until it sounds like something you’d say, and cross out anything you already know you won’t do. Five rules you keep are worth more than nine you feel guilty about.",
+    "The page below is a first draft of rules for your own house, put together from your answers in the other chapters. Some of it will be wrong. Change the words until it sounds like something you’d say, and cross out anything you already know you won’t do. Five rules you keep are worth more than ten you feel guilty about.",
     "There’s a space for three names first, and it’s the part to take most seriously. Everything else here gets easier with other people and close to impossible without them. Epicurus thought hard about what makes a life happy, and he put friendship above everything else on the list.",
     "Nobody knows how the next twenty years will go, including the people who sound certain. If it turns out better than you feared, you’ll have low bills, useful skills and friends who come to dinner. You won’t have wasted your time."],
   steps: ["How to make it stick",["Print it and put it somewhere you’ll see it every day, such as next to the kettle.","Read it on Sundays with the people you live with. If you’ve broken the same rule three weeks in a row, change the rule.","Start with the easiest one, tomorrow.","If you’ve been sleeping badly or feeling hopeless for weeks, see a doctor and tell a friend. This is common, it can be treated, and a list of rules won’t fix it."]],
@@ -233,6 +260,21 @@ const HOURS = [
     ["To feel one’s ties to a land, one’s love for certain men, to know there is always a place where the heart can find rest—these are already many certainties for one man’s life.","Albert Camus, Nuptials","camus",""],
     ["Many philosophers hold that hope, properly understood, is independent of probability assessments.","Stanford Encyclopedia, Hope","hope","You can hope for something without thinking it’s likely."]]
 }];
+// Values: key, name, what it means, the question it asks of a decision (yes always means "do it")
+const LENS=[
+["family","Family","The people who depend on you","Would it be good for the people who depend on me?"],
+["friends","Friendship","The people you chose","Would I see more of my friends?"],
+["freedom","Freedom","Nobody being able to push you around","Would it be harder for anyone to push me around?"],
+["safety","Safety","Being able to cope when things go wrong","If it went badly, would we still be all right?"],
+["honesty","Honesty","Having nothing to hide","Could I tell everybody the truth about it?"],
+["skill","Skill","Getting good at something hard","Would I get better at something worth doing?"],
+["use","Usefulness","Somebody being better off because of you","Would anybody be better off because of it?"],
+["pleasure","Pleasure","Enjoying your ordinary days","Would I enjoy my ordinary days more?"],
+["fair","Fairness","Nobody else paying for what you get","Would I still agree to it if I were the other person?"],
+["respect","Respect","The good opinion of people you admire","Would the people I admire think well of it?"],
+["faith","Faith","Something larger than your own life","Does it fit with what I believe is bigger than me?"],
+["new","Adventure","Trying things while you still can","Would I be sorry if I never tried it?"]];
+const ASK=["Should we move somewhere cheaper?","Should I take work I don’t respect because the money’s good?","Should I work less and live on less?","Should we share a home with other people?","Should I stay close to my parents?"];
 // Labours: need, what matters most, start here, leave alone, good enough when
 const BREAK=[
 ["Heat","Stopping the warm air getting out. After that, keeping people warm, which is far cheaper than warming rooms.","On a windy day, wet the back of your hand and go round the doors and windows. Stuff or seal wherever you feel cold. Then choose one room to be the warm one this winter, and bring the lamps in.","New heating systems, until the gaps are done. Never cover a vent or a flue, and leave mains wiring to an electrician.","You can sit and read for an hour in January without getting cold."],
