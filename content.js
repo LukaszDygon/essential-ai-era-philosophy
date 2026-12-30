@@ -44,7 +44,7 @@ const HOURS = [
   turn: [
     "Immanuel Kant gave the best reply to Hobbes. Some things have a price, he said, because you can swap them for something else just as good. An hour of weaving is like that. A person isn’t, because nobody can be swapped for your sister or your oldest friend, however good the replacement is at the job. Kant’s word for what people have was dignity, and he thought every human being has it in full, including the ones who are no use to anyone.",
     "You have to make up your mind about this while things are going well. Once you’ve been turned down for eleven jobs in a row, you’ll be in no state to work out a theory of human worth, and you’ll fall back on whatever you already believed.",
-    "Go through the list below and say what would lose value if nobody would pay you any more. Then drag the price down to nothing and see if you were right."],
+    "Think about what would really change on the day nobody wanted to pay you. An hour of your work would sell for less, and your job title would go. You’d still understand everything you’d ever learned. The promises you’d kept would still be kept, and your closest friend would still want to hear from you."],
   steps: ["How to stop thinking like Hobbes",["Listen to how you talk about people in badly paid jobs. Whatever you think of them now, you’ll think of yourself if you ever join them.","When a stranger asks what you do, tell them about something you aren’t paid for. It feels strange, and noticing how strange it feels will teach you a lot.","For one week, write down each thing you did that somebody was glad of and nobody paid for. If the list is empty at the end, you’ve found something to fix."]],
   against: "Comfortable people love telling poor people about their dignity, mostly because it’s cheaper than paying them. Dignity doesn’t feed anyone. Simone Weil left her teaching job in 1934 to work in factories, and what she wrote about afterwards was humiliation. She understood the philosophy perfectly well and the place still ground her down.",
   voices: [
@@ -168,10 +168,10 @@ const HOURS = [
     "The economist Fred Hirsch described this in the 1970s with a crowd watching a parade. If you stand on tiptoe, you see better. When everybody stands on tiptoe, nobody sees any better than before and now their legs hurt.",
     "A lot of career advice is advice about standing on tiptoe. It works, as long as other people don’t take it. The people giving it usually did well themselves, so they believe that effort is what did it, and they’re half right. They never hear from the millions who tried as hard as they did and got nothing. When there are 255 people for each place, 254 will be disappointed whatever they do, and telling them to believe in themselves is cruel."],
   turn: [
-    "Try it below. Each time you push the button you’ll get ahead, and you’ll be able to watch how long it lasts.",
+    "Suppose a hundred people want five places, so each of them has a one in twenty chance. Now they all put in a hundred extra hours. The chance is still one in twenty, and between them they’ve spent ten thousand hours to keep it there.",
     "You’ll still have to compete for some things. You need to eat, and if there’s a decent job going then of course you should apply. But go in knowing the amount you need, and once you’ve got it, stop. The people who get hurt worst are the ones who came for a living and stayed for the ranking.",
     "Here’s a way to tell the two apart. Ask whether you’d still want the thing if everybody on your street had one. You’d still want a dry house, a good friend or a healthy child. If you’d stop wanting the car, you never wanted a car. You wanted to be ahead of the neighbours, and they want to be ahead of you, so that’s never going to be settled."],
-  steps: ["Before you join a queue",["Find out how many people are in it. Most people never check, and they blame themselves when they lose.","Set a date or a number of tries, and tell someone what it is. When you get there you’ll want to try once more, and they can remind you what you said.","Tell people you know that you’re looking. Small jobs often go to a friend of a friend and are never advertised, so helping your neighbour move house may do more for you than another certificate."]],
+  steps: ["Before you apply for anything",["Find out how many others are applying. Most people never check, and they blame themselves when they lose.","Set a date or a number of tries, and tell someone what it is. When you get there you’ll want to try once more, and they can remind you what you said.","Tell people you know that you’re looking. Small jobs often go to a friend of a friend and are never advertised, so helping your neighbour move house may do more for you than another certificate."]],
   against: "This could sound like telling people to know their place. It isn’t meant to. If you look at the people who own everything and feel angry, somebody will tell you that you’re just envious. Perhaps you are. But you can also be angry because the way they got it was unfair, and that’s a judgement about them which might well be correct.",
   voices: [
     ["A perpetual and restless desire of power after power, that ceases only in death.","Thomas Hobbes, on what drives people","montaigne","Hobbes thought that this was true of the whole human race."],
@@ -196,7 +196,7 @@ const HOURS = [
     "Philosophers like Philip Pettit still argue this way. On their view you’re unfree whenever somebody could interfere with you as they pleased, even if they never do. You can see it in how people behave around a boss who has done nothing wrong. They laugh too quickly at the jokes, and they check what mood he’s in before asking for a day off."],
   turn: [
     "You’re going to be offered a lot of kindness by people who own things. There’ll be free services, generous terms, perhaps even free money. Take it if it helps. Just keep asking what you would do if it stopped on Friday, because if the answer is “nothing”, then being nice to you is a choice they can go back on.",
-    "List the people and companies you depend on below, and mark the ones that could drop you, the ones you couldn’t easily leave and the ones that never ask your opinion. Then move the kindness slider. It changes how comfortable you are and leaves everything else where it was.",
+    "List the people and companies you depend on below, and mark the ones that could drop you, the ones you couldn’t easily leave and the ones that never ask your opinion. Leave out how nice they are to you, since that can change without your having any say in it.",
     "Some of this you can fix alone, with savings and a second option. The rest takes other people. One tenant who complains is a nuisance, and forty tenants who complain are a negotiation. Arendt thought all power begins like that, with people acting together, and that rulers lose it when the people stop."],
   steps: ["How to be harder to push around",["Keep your own copies of your photos, documents and contacts. If a company can lock you out of your own life, it has too much of it.","Read your lease and your work contract this week. Find out how much notice you’d get, while it’s still only a matter of interest.","Set up a second source of income, even a tiny one. The first fifty pounds from somewhere else changes how you talk to your boss.","Join the union, the tenants’ group or the credit union. If there isn’t one, ask two neighbours whether they’d start one with you."]],
   against: "Some people take this too far. They trust nobody, owe nobody anything and end up alone with a cellar full of tins. You’ll always depend on people, and you should want to. With a friend, though, it runs in both directions, and each of you would be sorry to lose the other. That’s what is missing when one side holds all the cards.",
@@ -248,15 +248,19 @@ const GOODS=[
 ["company","Company","People you didn’t have to arrange to see"],
 ["standing","Standing","Being known for something"],
 ["shape","A shape to the day","A reason to get up"]];
-const THINGS=[
-["An hour of your work, for hire",1],
-["Being the one who knows the system",1],
-["Your job title",1],
-["Understanding something hard",0],
-["A promise you kept",0],
-["Being somebody’s closest friend",0],
-["Being able to tell when a thing is well made",0],
-["Having once been brave",0]];
+// Revision: [question, answer]. An answer can be the name of a sum in app.js, written "=name".
+const REVISE={
+lauds:[
+["What did the researchers in Marienthal notice about a hundred men?","Eighty-eight of them weren’t wearing a watch, because nobody was expecting them anywhere."],
+["Apart from the wage, what can a job give you?","You get good at something, you’re useful, you have company, people recognise what you do, and you have a reason to know what time it is."],
+["The weavers were as good as ever. Why did their pay fall?","Too many people had joined the trade, so employers could always find somebody cheaper. Later the power loom did the same work faster."],
+["What did Kant think was the difference between a price and dignity?","A thing has a price if you can swap it for something just as good. Nobody can be swapped like that, so everybody has dignity, whatever they earn."]],
+none:[
+["How much do you need to find each month?","=gap"],
+["Epicurus could make a feast out of a pot of cheese. What did that protect him from?","Anyone who might have threatened to take his comforts away. He needed so little that there wasn’t much to threaten."],
+["Which household skill did you say you’d learn first?","=skill"],
+["What are Hannah Arendt’s three kinds of activity?","Keeping everyone alive, making things that last, and starting something in public with other people."],
+["What would you keep doing if nobody paid you, a machine did it better and nobody ever saw?","=practice"]]};
 const COSTS=[
 ["Roof",1100,1,1],
 ["Food you cook",520,1],
