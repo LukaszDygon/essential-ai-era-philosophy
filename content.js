@@ -1,4 +1,4 @@
-// All the words live here. Quotations are checked against the local SEP archive (../sep-tools/data/html).
+// All the words live here. voices: [quotation, who, SEP entry, note]; the first opens the chapter. Quotations are checked against the local SEP archive (../sep-tools/data/html).
 const SEP = s => `https://plato.stanford.edu/entries/${s}/`;
 const HOURS = [
 {
@@ -22,9 +22,10 @@ const HOURS = [
     "Then take the job away and see what’s left burning. The point of doing this is only to find out which worry is which. The money gets a chapter of its own later on, and it’s easier to think about when it isn’t mixed up with everything else."],
   steps: ["For the next bad night",["Keep a pencil by the bed. Write down what you’re afraid of as a full sentence, with a full stop at the end of it. “Everything” doesn’t count.","Next to it write whether it’s about money or about one of the other five.","If there’s something small you could do about it in the morning, a phone call or a form, write that down too. Then try to leave it there. Nobody has ever sorted out their life at ten past three.","If you’re still awake after that, get up and make some toast."]],
   against: "Gheaus and Herzog themselves would say I’m being too breezy. Their view is that work is still the best place to find these things, because it takes up so many of our waking hours. If they’re right, a society that lets the work disappear owes people something in return. I’d agree with that. I just wouldn’t wait for it to arrive.",
-  quote: "A sense of social recognition or identity can be rooted in domains of human life besides employment, such as volunteer work, family life, religion, or friendship.",
-  src: ["work-labor","Work and Labor"],
-  plain: "The dry way of saying that plenty of people matter a great deal without being employed."
+  voices: [
+    ["The stage sets collapse. Rising, streetcar, four hours in the office or the factory, meal, streetcar, four hours of work, meal, sleep, and Monday Tuesday Wednesday Thursday Friday Saturday and Sunday according to the same rhythm …","Albert Camus, The Myth of Sisyphus","camus","He thought that one day you stop on the stairs and ask why."],
+    ["The workplace is the single most important site of cooperative interaction and sociability among adult citizens outside the family.","Cynthia Estlund","work-labor","Which is why it’s so quiet when it goes."],
+    ["A sense of social recognition or identity can be rooted in domains of human life besides employment, such as volunteer work, family life, religion, or friendship.","Stanford Encyclopedia, Work and Labor","work-labor",""]]
 },
 {
   id: "lauds",
@@ -46,9 +47,10 @@ const HOURS = [
     "In the list below, say which things would lose their value if nobody would pay you any more. Then drag the price down and see whether you agree with yourself."],
   steps: ["Some practice",["Next time a stranger asks what you do, tell them about something you’re not paid for. It’s awkward the first few times. You can say you grow leeks.","For a week, write down one thing a day that somebody was glad of and nobody paid for. If you get to Thursday and can’t think of any, that’s worth knowing, and it’s fixable by Friday.","Notice how you talk about people in badly paid jobs. Whatever you think about them when you’re doing well is what you’ll think about yourself when you aren’t."]],
   against: "There’s a long history of comfortable people telling poor people that they have dignity and leaving it at that. If somebody’s hungry, the thing to give them is a meal. Simone Weil, who left her teaching job in 1934 to work in factories and see what it was like, came back writing about humiliation, and she knew her Kant.",
-  quote: "The value or worth of a man is, as of all other things, his price — that is to say, so much as would be given for the use of his power.",
-  src: ["respect","Respect, quoting Hobbes"],
-  plain: "That is Hobbes, and you are allowed to think he was wrong."
+  voices: [
+    ["The value or worth of a man is, as of all other things, his price—that is to say, so much as would be given for the use of his power …","Thomas Hobbes, Leviathan","respect",""],
+    ["As an end in himself he possesses a dignity by which he exacts respect for himself from all other beings in the world.","Immanuel Kant, The Metaphysics of Morals","respect","He means anybody at all, including you on a bad day."],
+    ["There is as much dignity in tilling a field as in writing a poem.","Booker T. Washington, Up from Slavery","work-labor","He was born into slavery and had done a good deal of both kinds of work."]]
 },
 {
   id: "prime",
@@ -71,9 +73,10 @@ const HOURS = [
     "When you’ve had a go at cutting things, try the slider for sharing the house. It does more than all the small economies put together, and I suspect Epicurus knew that when he bought the garden."],
   steps: ["Cutting down without making everyone miserable",["Start with housing, food, heating and getting about, because that’s where the money is.","Try giving a thing up for a month before you decide. Some of them you’ll forget you ever had. Others you’ll miss every day, and those should come back without any guilt attached.","Be suspicious of anything you buy so that somebody else will see it.","Leave alone the dentist, any medicine you need, and whatever it costs to have people round. Those get more expensive when you skip them.","Do it with whoever you live with. A budget that one person has imposed on the rest of the house lasts until about the second week."]],
   against: "Telling people to want less is also what you’d do if you were hoping to pay them less, and it’s been used that way for a very long time. Living simply because you’ve chosen to is one thing. Being cold because you can’t pay for heating is another, and no Greek philosopher makes it all right.",
-  quote: "The greatest benefit of self-sufficiency is freedom.",
-  src: ["epicurus","Epicurus"],
-  plain: "If you do not need much, there is not much that can be held over you."
+  voices: [
+    ["The greatest benefit of self-sufficiency is freedom.","Epicurus, Vatican Sayings","epicurus",""],
+    ["Epicurus was famously content with little, since on such a diet a small delicacy is as good as a feast.","Stanford Encyclopedia, Epicurus","epicurus","Hence the cheese."],
+    ["One should keep the level of one’s resources high enough to secure the leisure necessary for such a life, but not so high that one’s external equipment becomes a burden and a distraction rather than an aid to living well.","Stanford Encyclopedia, Aristotle’s Ethics","aristotle-ethics","The life in question is a philosopher’s, but it would do for most people."]]
 },
 {
   id: "labours",
@@ -95,9 +98,10 @@ const HOURS = [
     "Pick one thing to learn this season. If you try to take up baking, plumbing and hens in the same month you’ll end up with cold hands and a grudge against hens."],
   steps: null,
   against: "There is a kind of person who gets very excited about self-sufficiency, and it’s worth checking who’s doing the washing-up at their house. All this extra work has to be done by somebody. Very often it ends up with one woman who was already tired. Say out loud who is doing what, and swap. And don’t try to do without the neighbours: nobody in history has really been self-sufficient, and the ones who came closest had a horrible time.",
-  quote: "Whether someone has the capability to achieve a certain doing or being depends on so-called ‘conversion factors’.",
-  src: ["capability-approach","The Capability Approach"],
-  plain: "Owning a thing and being able to use it are different, and the second one can be learned."
+  voices: [
+    ["Work is of two kinds: first, altering the position of matter at or near the earth’s surface relatively to other such matter; second, telling other people to do so.","Bertrand Russell, In Praise of Idleness","work-labor","He goes on to say that the first kind is unpleasant and badly paid."],
+    ["The materials of action are indifferent, but the use we make of them is not indifferent.","Epictetus, Discourses","epictetus","Epictetus had been a slave. He taught that what you do with what you’ve been handed is the part that’s yours."],
+    ["… were these all to be pushed aside and asked to wait while I saved my soul by two hours’ work at baking bread?","Jane Addams, Twenty Years at Hull-House","addams-jane","Tolstoy had told her off for not doing her own manual work. She went home meaning to bake every day, and found there was a queue of people at the door who needed her for something else."]]
 },
 {
   id: "terce",
@@ -119,9 +123,10 @@ const HOURS = [
     "Here’s a week for you to colour in. As it stands it’s Wat’s, near enough. Leave some rest in it, and I’d count lying on the grass as rest, and a nap, and looking at a river. If a day has all three of Arendt’s kinds in it somewhere, even twenty minutes of each, it usually turns out to have been a good one."],
   steps: ["What seems to help",["Get up and eat at about the same times. You can let everything in between slide around.","Do whatever needs a clear head before lunch.","Arrange to see somebody, by name, on particular days. At work you ran into people by accident, and it’s a shock how completely that stops.","Leave the phone in another room, ideally one that’s cold."]],
   against: "Arendt had the ancient Greeks in mind, and the men arguing in the square in Athens were free to do it because women and slaves were at home doing the first kind of work. If your week looks wonderful on paper, have a look at who’s cooking in it.",
-  quote: "Labor is judged by its ability to sustain human life … work is judged by its ability to build and maintain a world fit for human use, and action is judged by its ability to disclose the identity of the agent.",
-  src: ["arendt","Hannah Arendt"],
-  plain: "Keeping people alive, making things that last, and showing others who you are."
+  voices: [
+    ["“Those mini-fish coming from there and cruising around, relaxed and unhurried, are fish at leisure.” … “You are not a fish; from whence do you know the leisure of fish?”","Zhuangzi and his friend Hui Shi, on a bridge","zhuangzi","They argue about it for some time. Neither of them seems to have anywhere to be."],
+    ["… in carrying out deliberately and faithfully the hundred little purposes which every man’s genius must have suggested to him.","Henry David Thoreau, Wild Fruits","thoreau","This is how he thought a good part of our time should be spent."],
+    ["Labor is judged by its ability to sustain human life … work is judged by its ability to build and maintain a world fit for human use, and action is judged by its ability to disclose the identity of the agent.","Stanford Encyclopedia, Hannah Arendt","arendt",""]]
 },
 {
   id: "sext",
@@ -142,9 +147,11 @@ const HOURS = [
     "I can’t tell you what yours is. It ought to be hard enough that you’ll still be getting better at it in ten years, and it’s a help if it’s cheap. The three questions below are for sorting out the things you love from the things you were paid or praised for. The third one catches almost everybody."],
   steps: ["Beginning, or beginning again",["Choose one thing. You can have the others later.","Find someone who does it and ask them what they’d learn first if they were starting over. They’ll have opinions.","Twenty minutes most days will get you further than a whole Sunday now and then.","Keep it where you can see it. A lute in a cupboard is a piece of furniture.","After a month or so you’ll suddenly hear how bad you are. This is because your ear has improved faster than your hands. Everybody goes through it, and a lot of people stop there, which is a pity."]],
   against: "Susan Wolf would want to add something here. She says a life has meaning when you love something that deserves it, and that both halves count. You could spend thirty years on a perfect collection of beer mats and be very happy, and she’d still ask you about the mats. There’s nothing wrong with beer mats, but it’s a fair question.",
-  quote: "We cannot hire others to sunbathe for us or enjoy a musical performance for us because the value of such leisure activities is contingent upon our performing the activities.",
-  src: ["work-labor","Work and Labor"],
-  plain: "Nobody can do your enjoying for you."
+  voices: [
+    ["The question is not who will hit the ring, but who will make the best runs at it.","Michel de Montaigne, Essays","montaigne","The ring hung from a post, and you rode at it with a lance. Most people missed."],
+    ["Playing a game is the voluntary attempt to overcome unnecessary obstacles.","Bernard Suits, The Grasshopper","sport","You could carry the golf ball to the hole."],
+    ["We cannot hire others to sunbathe for us or enjoy a musical performance for us …","Stanford Encyclopedia, Work and Labor","work-labor",""],
+    ["The struggle itself toward the heights is enough to fill a man’s heart. One must imagine Sisyphus happy.","Albert Camus, The Myth of Sisyphus","camus","Sisyphus is the one with the boulder."]]
 },
 {
   id: "none",
@@ -166,9 +173,10 @@ const HOURS = [
     "It’s worth asking of the other things whether you’d still want them if everyone on your street had one too. A good friend passes that test, and so does a dry house, or being able to speak Italian. The car may not."],
   steps: ["Before you go and stand in it",["Find out what the odds are. People will put three months into something without asking how many others are doing the same.","Decide in advance when you’ll stop, and tell someone, since you won’t be a good judge of it later on.","Ask around first. A lot of work, especially the smaller sort, goes to somebody that somebody already knows. Being the person who helped move a wardrobe counts for more than you’d think."]],
   against: "You could read all this as advice to keep quiet and be content with apples. I don’t mean it like that. If you look at the castle and feel angry, someone is bound to tell you that it’s envy. It might be. But there’s a difference between wanting what another person has and thinking that the way they got it was wrong, and you’re allowed to think that.",
-  quote: "It is a “rat race” in which everyone keeps the same relative position if everyone moves up by the same amount.",
-  src: ["markets","Markets"],
-  plain: "Hirsch’s parade again, in the words of an encyclopedia."
+  voices: [
+    ["A perpetual and restless desire of power after power, that ceases only in death.","Thomas Hobbes, on what drives people","montaigne",""],
+    ["It is a “rat race” in which everyone keeps the same relative position if everyone moves up by the same amount.","Stanford Encyclopedia, Markets","markets","Hirsch’s parade again."],
+    ["It is a mark precisely of those desires that are neither natural nor necessary that they are hard to satisfy.","Stanford Encyclopedia, Epicurus","epicurus","He’d have said that hunger is easy to deal with, and wanting to be admired isn’t."]]
 },
 {
   id: "vespers",
@@ -182,7 +190,7 @@ const HOURS = [
     "Towards evening the lord comes down to the gate himself. He’s a pleasant man, and he looks tired. He says that nobody in the valley is going to go hungry while he’s there. There’ll be bread each day, and something to watch in the evenings, and he means it.",
     "It’s good bread. Wat takes some home and they all have seconds. It’s only later, when they’re clearing the table, that his mother asks what happens if the lord changes his mind, or dies, or has a son. Nobody has an answer, and she goes on drying the plate."],
   problem: [
-    "In 1769 Joseph Priestley, the same one who discovered oxygen, was writing about the American colonies. Britain hardly taxed them at all, and people in London thought they were making a fuss about nothing. Priestley’s reply was that a power which could make them pay one penny could make them pay the last penny they had.",
+    "In 1769 Joseph Priestley, the same one who discovered oxygen, was writing about the American colonies. Britain hardly taxed them at all, and people in London thought they were making a fuss about nothing. Priestley didn’t think the amount was the point. “By the same power, by which the people of England can compel them to pay one penny,” he wrote, “they may compel them to pay the last penny they have.”",
     "Philosophers in that tradition, of whom Philip Pettit is the best known now, think you can be unfree even when nobody’s bothering you. What matters is whether somebody could, whenever they liked. You can usually tell by the way people act around the person. They laugh a bit early. They wait to see what sort of mood he’s in before they bring up the roof.",
     "You might feel something like that about a landlord, or about the company that has all your photographs."],
   turn: [
@@ -191,9 +199,11 @@ const HOURS = [
     "Some of it you can sort out yourself with a spare key and a savings account. The rest you can’t, and there’s no clever trick to it. People have only ever got a say by turning up together and asking for one, usually several times, usually in a cold hall. Arendt thought that was what power was in the first place, and that lords only have the loan of it."],
   steps: ["Loosening things a little",["Get your photos, your papers and your phone numbers out of other people’s castles, and keep a copy at home.","Read your contract, or your lease. It’s tedious, but you want to know how much notice they have to give you before you need to know it.","Have a second way of earning something, even if it’s small and a bit silly.","Find out whether there’s already a union, or a tenants’ group, or a credit union. There often is, and it often consists of four people who’d love a fifth."]],
   against: "You can take this too far and end up trusting nobody, living in a hut with a lot of tinned food. We all depend on people, and most of the best things in life come from it. What makes the lord different from a friend is that you couldn’t do without him and he could easily do without you.",
-  quote: "Not to make our master a better person … but to render him less of a master.",
-  src: ["republicanism","Republicanism"],
-  plain: "It is an old idea: work on the job of lord, and do not worry so much about who has it."
+  voices: [
+    ["“I’ll give you three [rations] in the morning and four in the evening.” The monkeys seemed angry. “Ok, I’ll give you four in the morning and three in the evening.” The monkeys were happy.","Zhuangzi","zhuangzi","Zhuangzi rather admired the monkey keeper. Wat’s mother would have had a question about who was holding the nuts."],
+    ["It was slavery—not its mere incidents—that I hated.","Frederick Douglass, My Bondage and My Freedom","republicanism","Douglass had been enslaved, and nothing in this guide compares with that. But nobody has put more plainly why a gentler master isn’t the answer."],
+    ["Not to make our master a better person … but to render him less of a master.","Stanford Encyclopedia, Republicanism","republicanism",""],
+    ["Power springs up whenever people get together and act in concert …","Hannah Arendt, Crises of the Republic","arendt",""]]
 },
 {
   id: "compline",
@@ -215,9 +225,11 @@ const HOURS = [
     "None of this depends on the future being good. Nobody knows what it’ll be like, and the people who are surest about it keep changing their minds. If it all blows over and everybody gets a nice job, you’ll have learned to make soup and got to know the neighbours."],
   steps: ["Keeping it",["Print it, or copy it out by hand, and put it up near the kettle.","Read it through on a Sunday with whoever else it concerns. If you’ve broken the same line three weeks running, change the line.","Do the easiest one tomorrow.","If the nights have been bad for weeks and nothing shifts them, go and see a doctor, and tell a friend as well. Lots of people have been where you are and it does get treated."]],
   against: "Someone’s bound to point out that supper with the neighbours won’t change who owns the castle. That’s true. But the meeting about the well started at a supper, and so have most things like it, and in any case people have to eat.",
-  quote: "Many philosophers hold that hope, properly understood, is independent of probability assessments.",
-  src: ["hope","Hope"],
-  plain: "You can plant beans without any idea what sort of summer it will be."
+  voices: [
+    ["Friendship goes dancing round the world, announcing to all of us to wake up to happiness.","Epicurus, Vatican Sayings","epicurus",""],
+    ["It is better that two should be together than one; for they have the advantage of their society. If one fall he shall be supported by the other.","Ecclesiastes","solidarity",""],
+    ["To feel one’s ties to a land, one’s love for certain men, to know there is always a place where the heart can find rest—these are already many certainties for one man’s life.","Albert Camus, Nuptials","camus",""],
+    ["Many philosophers hold that hope, properly understood, is independent of probability assessments.","Stanford Encyclopedia, Hope","hope","You can plant beans without any idea what sort of summer it will be."]]
 }];
 // Labours: need, what matters most, start here, leave alone, good enough when
 const BREAK=[
