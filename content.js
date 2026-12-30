@@ -207,6 +207,42 @@ const HOURS = [
     ["Power springs up whenever people get together and act in concert …","Hannah Arendt, Crises of the Republic","arendt",""]]
 },
 {
+  id: "habit",
+  name: "Habit",
+  art: ["Albrecht Dürer, St Jerome in His Cell, 1511","https://clevelandart.org/art/1934.345","St Jerome bends over his desk, writing by hand, with his lion asleep on the floor."],
+  alt: "Woodcut: an old bearded man writes at a desk in a small room while a lion lies in front of him",
+  q: "Whose words are you using?",
+  h1: "Coming round to whoever is above you",
+  h2: "Hating it is no way to live either",
+  story: [
+    "A team of researchers went through more than 700,000 hours of podcasts to see how people talk when they aren’t reading from a script. After ChatGPT came out, some of its favourite words, such as “delve” and “meticulous”, suddenly became more common in ordinary conversation.",
+    "Then they ran an experiment on 496 people. A short chat with a chatbot was enough to get people using its words as if they were their own.",
+    "They’re only words, and nobody was harmed. But if you can pick up somebody’s vocabulary without deciding to, you can pick up their opinions the same way, along with their opinion of you."],
+  problem: [
+    "In the 1500s Montaigne’s closest friend, Étienne de La Boétie, asked why millions of people obey one tyrant when they could easily refuse. He thought it worked like a rope. Five or six favourites do well out of the tyrant. Six hundred people do well out of those six, and six thousand out of the six hundred, until an enormous number of people are each holding on to some small advantage that they’re afraid to lose.",
+    "You’ll see this with AI. Somebody whose own trade is being wiped out will tell you how marvellous it is. They aren’t necessarily stupid or dishonest. Their boss may be listening, or the little work they’ve got left may depend on it. It also hurts to be damaged by something you can’t stop, and it hurts less if you decide that it’s good. The philosopher Jon Elster compares this to the fox in the fable, who can’t reach the grapes and so decides that he never wanted them.",
+    "After that they start to see people differently. If the winners deserve to win, then the losers must have done something wrong, so the neighbour who was laid off should have adapted faster. Sooner or later they have to judge themselves that way too. W. E. B. Du Bois, writing about being black in America, called it “measuring one’s soul by the tape of a world that looks on in amused contempt and pity.” What he described was far worse than losing a trade, but anyone who’s looked down on for long enough can catch the habit.",
+    "Their old friends see them differently as well, and stop telling them things. Meanwhile the owners they’ve been praising don’t know they exist. They’ve walked out on one group without being let into the other."],
+  turn: [
+    "If you’re angry, you’re more likely to make the opposite mistake. You may have every right to the anger. But you read about it every day, then it’s all you talk about, then it decides who your friends are, and eventually you’d be a bit lost if somebody fixed the problem. The political theorist Wendy Brown calls these “wounded attachments”. The injury has become your answer to the question of who you are, so you can’t afford to let it heal.",
+    "It’s also a bad deal. If your whole personality is being against AI, then AI is still choosing what you think about all day. The people who own it won’t notice, and your family will.",
+    "Try treating it like a motorway that somebody built past your house. They make money from it and you get the noise. You can say so, and campaign against the next one, and still drive on it when you need to get to the hospital. It’s a fact about where you live now, and most days you’ll have other things to think about.",
+    "As for not turning into the thing yourself, remember that you have something to lose and it doesn’t. A chatbot will praise your question, agree with you and see both sides of everything, and if it’s wrong, nothing happens to it. You have to go on living near the people you talk to. So say what you think, in the words you’d use at home. Tell people when you don’t know. Disagree with somebody you like, and stay for dinner."],
+  steps: null,
+  cases: ["When it comes up",[
+    ["A friend tells you how much it’s done for them","Believe them, because it probably has. You can be pleased for them and still say, “It cost me my work, so I see it differently.” Say it once, without a speech, and then ask about their children."],
+    ["Somebody who’s losing by it tells you it’s wonderful","Leave the argument alone and ask how work’s going. People change their minds around friends who didn’t make them feel stupid. If their job goes too, they’ll need somebody to ring, and you want them to be able to ring you."],
+    ["You’re made to use it, at work or to fill in a form","Use it, finish the task and go home. Doing what you have to do isn’t a betrayal of anybody. Just don’t pretend to love it, because the next thing you’ll be asked to do is say so to somebody who’s about to be let go."],
+    ["It would really help you with something","Decide it the way you’d decide about any tool. Who gets the benefit? What are you handing over? Is there a skill you’d lose and want back? If you use it, you don’t have to defend it, and if you don’t, you don’t have to tell everyone."],
+    ["You hear yourself defending it","Ask what it would cost you to say the opposite out loud. If the answer is your wages, that’s a good reason to keep quiet at work. It isn’t a reason to believe it."],
+    ["You’ve been furious about it for weeks","Pick one thing to do, such as going to a union meeting or writing to somebody who has a vote on it, and give it one evening a week. Stay away from the news about it for the other six. Your anger does nothing to the owners while you’re sitting on the sofa with it."]]],
+  against: "There’s a good case for making an identity out of an injury. Unions, civil rights movements and patients’ groups all started when people looked at each other and said, “This is being done to us.” And when a group of people are told to be calm and practical, it’s often by somebody who’d like them to go away. So find the others, and say “us” when it helps. What you want to avoid is having nothing else to talk about when the meeting’s over.",
+  voices: [
+    ["At first he is nothing. Only afterward will he be something, and he himself will have made what he will be.","Jean-Paul Sartre, Existentialism Is a Humanism","existentialism","He means all of us. What happens to you comes into it, but it doesn’t finish the job."],
+    ["It is a peculiar sensation, this double-consciousness, this sense of always looking at one’s self through the eyes of others.","W. E. B. Du Bois, The Souls of Black Folk","double-consciousness","Du Bois wrote this in 1903 about racism, and the words belong to that first."],
+    ["Politicized identity thus enunciates itself, makes claims for itself, only by entrenching, restating, dramatizing, and inscribing its pain in politics …","Wendy Brown","identity-politics","Put simply, if your pain is what gets you heard, you’ll have to keep hold of the pain."]]
+},
+{
   id: "examen",
   name: "Examen",
   art: ["Albrecht Dürer, Christ Taking Leave of His Mother, about 1504","https://clevelandart.org/art/1959.99.17","A son tells his mother that he’s leaving. She has sunk to the ground, and another woman is holding her up."],
@@ -249,7 +285,7 @@ const HOURS = [
     "You’ve probably made big promises to yourself before. They tend to get made late at night, by somebody who feels inspired, and they have to be kept on a wet Tuesday by somebody who doesn’t. The person making the promise always thinks willpower will cover the gap, and it never does.",
     "Benedict’s rules assume that people will be tired, late, greedy and annoyed with each other. They say when to get up, when to eat and what to do about the man who oversleeps. Because it’s written down, nobody has to feel like doing it. That’s a much lower bar than being a good person every day, and you can actually get over it."],
   turn: [
-    "The page below is a first draft of rules for your own house, put together from your answers in the other chapters. Some of it will be wrong. Change the words until it sounds like something you’d say, and cross out anything you already know you won’t do. Five rules you keep are worth more than ten you feel guilty about.",
+    "The page below is a first draft of rules for your own house, put together from your answers in the other chapters. Some of it will be wrong. Change the words until it sounds like something you’d say, and cross out anything you already know you won’t do. Three rules you keep are worth more than a page of them that you feel guilty about.",
     "There’s a space for three names first, and it’s the part to take most seriously. Everything else here gets easier with other people and close to impossible without them. Epicurus thought hard about what makes a life happy, and he put friendship above everything else on the list.",
     "Nobody knows how the next twenty years will go, including the people who sound certain. If it turns out better than you feared, you’ll have low bills, useful skills and friends who come to dinner. You won’t have wasted your time."],
   steps: ["How to make it stick",["Print it and put it somewhere you’ll see it every day, such as next to the kettle.","Read it on Sundays with the people you live with. If you’ve broken the same rule three weeks in a row, change the rule.","Start with the easiest one, tomorrow.","If you’ve been sleeping badly or feeling hopeless for weeks, see a doctor and tell a friend. This is common, it can be treated, and a list of rules won’t fix it."]],
