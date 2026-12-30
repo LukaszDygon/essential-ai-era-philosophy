@@ -27,5 +27,5 @@ The money figures are rough examples, not financial advice.
 - The noonday demon: Evagrius, [*On the Eight Thoughts*](https://www.earlychurchtexts.com/public/evagrius_of_pontus_eight_logismoi.htm).
 - Kasparov: [History.com](https://www.history.com/this-day-in-history/may-11/deep-blue-defeats-garry-kasparov-in-chess-match).
 - Indian Railways: [Business Standard / PTI, April 2018](https://business-standard.com/article/pti-stories/railways-receives-2-3-crore-applications-for-90-000-advertised-jobs-118042401029_1.html).
-- Douglass and the Aulds: Frederick Douglass, *Narrative of the Life* (1845), chapters [6](https://teachingamericanhistory.org/document/narrative-of-the-life-of-frederick-douglass-an-american-slave-chapter-vi/) and 7.
+- Pullman: [the Pullman Strike](https://en.wikipedia.org/wiki/Pullman_Strike) and [the town](https://en.wikipedia.org/wiki/Pullman,_Chicago).
 - Benedict and the poisoned wine: Gregory the Great, [*Dialogues*, book 2](https://ccel.org/ccel/gregory/life_rule.ii.iv.html).

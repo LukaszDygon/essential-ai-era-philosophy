@@ -50,7 +50,7 @@ const HOURS = [
   voices: [
     ["The value or worth of a man is, as of all other things, his price—that is to say, so much as would be given for the use of his power …","Thomas Hobbes, Leviathan","respect",""],
     ["As an end in himself he possesses a dignity by which he exacts respect for himself from all other beings in the world.","Immanuel Kant, The Metaphysics of Morals","respect","This covers everybody, whatever they earn."],
-    ["There is as much dignity in tilling a field as in writing a poem.","Booker T. Washington, Up from Slavery","work-labor","Washington was born into slavery and went on to run a college."]]
+    ["There is as much dignity in tilling a field as in writing a poem.","Booker T. Washington, Up from Slavery","work-labor","Washington ran a college where students learned trades as well as books."]]
 },
 {
   id: "prime",
@@ -90,7 +90,7 @@ const HOURS = [
     "She got home and found people waiting to see her as soon as she’d finished breakfast, along with piles of letters. They needed help and they couldn’t eat her principles. She gave up on the baking."],
   problem: [
     "Addams already had useful work to do. If your income falls a long way, you may not have a choice about the bread. People who’ve never been short of money imagine that being poor is simple. In fact it’s a second job. You travel further to the cheaper shop, you wait in all day for a repairman who doesn’t come, and you have to learn how the boiler works because you can’t afford the person who knows.",
-    "Expect more of this. Companies sell to whatever customers have got, and if millions of people end up with little money and plenty of time, then their time is what they’ll be charged. You’ll assemble it, queue for it and fix it yourself. You can resent that or you can get good at it, and the second one is warmer."],
+    "Expect more of this. Companies sell to whatever customers have got, and if millions of people end up with little money and plenty of time, then their time is what they’ll be charged. You’ll assemble it, queue for it and fix it yourself. You’re allowed to resent it. You’ll still be better off if you know how to do it."],
   turn: [
     "What Addams got right was asking what the bread was for. She’d wanted to bake so that she could feel better about herself. There’s a lot of that around, and you’ll know it when you see somebody spend four hundred on equipment to make their own jam. Learn the things that will keep your own house warm, fed and healthy, and ignore the ones that only look good.",
     "The economist Amartya Sen pointed out that a bicycle is only useful to somebody who can ride it. A sack of dried beans works the same way. To one family it’s a month of dinners and to another it’s a sack of dried beans, and the difference is whether anyone knows how to cook them.",
@@ -99,7 +99,7 @@ const HOURS = [
   against: "Doing everything yourself sounds noble until you ask who is actually doing it. In a lot of homes the extra work lands on one woman who was already tired. Write down who does what, and swap when it’s unfair. And stay on good terms with the neighbours, because nobody has ever really been self-sufficient, and a household that tries will wear itself out.",
   voices: [
     ["Work is of two kinds: first, altering the position of matter at or near the earth’s surface relatively to other such matter; second, telling other people to do so.","Bertrand Russell, In Praise of Idleness","work-labor","He adds that the first kind is unpleasant and ill paid, and the second is pleasant and highly paid."],
-    ["The materials of action are indifferent, but the use we make of them is not indifferent.","Epictetus, Discourses","epictetus","Epictetus had been a slave in Rome before he became a teacher."],
+    ["The materials of action are indifferent, but the use we make of them is not indifferent.","Epictetus, Discourses","epictetus","In other words, what you’ve been given matters less than what you do with it."],
     ["… were these all to be pushed aside and asked to wait while I saved my soul by two hours’ work at baking bread?","Jane Addams, Twenty Years at Hull-House","addams-jane","This is Addams explaining why she dropped Tolstoy’s idea."]]
 },
 {
@@ -183,16 +183,16 @@ const HOURS = [
   name: "Vespers",
   art: ["Hans Holbein, The Councillor, about 1526","https://clevelandart.org/art/1929.156","An official listens to a rich man while a poor man pulls at his sleeve."],
   alt: "Woodcut: a robed official talks to a rich man and turns his back on a poor man tugging his sleeve",
-  q: "The trouble with a kind master",
+  q: "The trouble with a kind landlord",
   h1: "Kindness can be withdrawn",
   h2: "Give fewer people that power",
   story: [
-    "Frederick Douglass was a boy when he was sent to Baltimore to live with Hugh and Sophia Auld. He was a slave, and Sophia had never had one before. He wrote later that she was “a woman of the kindest heart and finest feelings,” and that he was astonished by how good she was to him. She started teaching him to read.",
-    "Then her husband found out and told her to stop. A slave who could read, he said, would be no use to his master. She did stop. Over time she became harsher than he was, and in Douglass’s words “the tender heart became stone.”",
-    "Her kindness had been real. It had also been entirely up to her, and there was nothing the boy could do on the day it ended."],
+    "In the 1880s George Pullman, who made railway carriages, built a town for his workers near Chicago. It had a park, a library and well-made houses, and visitors came to admire it. Pullman owned all of it, and he was proud of how well he looked after people.",
+    "In 1893 the economy crashed. He cut wages by something like a quarter and left the rents as they were. Some of the workers who complained were dismissed. In May 1894 the rest went on strike, and it ended with the government sending in troops.",
+    "Jane Addams was living in Chicago at the time, and she compared him to King Lear, an old man who has been generous and can’t understand why nobody’s grateful. He really had been generous. But he’d done it on his own terms, and the people in his houses had no say when the terms changed."],
   problem: [
-    "Nothing in your life or mine compares to slavery, and Douglass shouldn’t be used to pretend that it does. But he saw something about power that applies in much milder cases. You can be treated very well by someone and still be at their mercy.",
-    "Joseph Priestley made the same point in 1769 about Britain’s American colonies. London thought the colonists were whining, because the tax they paid was tiny. Priestley said the amount was beside the point. “By the same power, by which the people of England can compel them to pay one penny,” he wrote, “they may compel them to pay the last penny they have.”",
+    "There was nothing foolish about taking one of those houses. They were better than most. The trouble was that the same man paid the wages and collected the rent, so one bad year for his business could leave a family with less money and the same bill, owed to the person who’d made the cut.",
+    "Joseph Priestley saw the same problem in 1769 about Britain’s American colonies. London thought the colonists were whining, because the tax they paid was tiny. Priestley said the amount was beside the point. “By the same power, by which the people of England can compel them to pay one penny,” he wrote, “they may compel them to pay the last penny they have.”",
     "Philosophers like Philip Pettit still argue this way. On their view you’re unfree whenever somebody could interfere with you as they pleased, even if they never do. You can see it in how people behave around a boss who has done nothing wrong. They laugh too quickly at the jokes, and they check what mood he’s in before asking for a day off."],
   turn: [
     "You’re going to be offered a lot of kindness by people who own things. There’ll be free services, generous terms, perhaps even free money. Take it if it helps. Just keep asking what you would do if it stopped on Friday, because if the answer is “nothing”, then being nice to you is a choice they can go back on.",
@@ -201,9 +201,8 @@ const HOURS = [
   steps: ["How to be harder to push around",["Keep your own copies of your photos, documents and contacts. If a company can lock you out of your own life, it has too much of it.","Read your lease and your work contract this week. Find out how much notice you’d get, while it’s still only a matter of interest.","Set up a second source of income, even a tiny one. The first fifty pounds from somewhere else changes how you talk to your boss.","Join the union, the tenants’ group or the credit union. If there isn’t one, ask two neighbours whether they’d start one with you."]],
   against: "Some people take this too far. They trust nobody, owe nobody anything and end up alone with a cellar full of tins. You’ll always depend on people, and you should want to. With a friend, though, it runs in both directions, and each of you would be sorry to lose the other. That’s what is missing when one side holds all the cards.",
   voices: [
-    ["It was slavery—not its mere incidents—that I hated.","Frederick Douglass, My Bondage and My Freedom","republicanism","He was writing after his escape, in 1855."],
-    ["“I’ll give you three [rations] in the morning and four in the evening.” The monkeys seemed angry. “Ok, I’ll give you four in the morning and three in the evening.” The monkeys were happy.","Zhuangzi","zhuangzi","He gets the same amount of food to the monkeys and they feel they’ve won. Watch for this in pay talks."],
-    ["Not to make our master a better person … but to render him less of a master.","Stanford Encyclopedia, Republicanism","republicanism",""],
+    ["Look others in the eye without reason for the fear or deference that a power of interference might inspire.","Philip Pettit, On the People’s Terms","domination","This is his test of whether you’re free."],
+    ["It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest.","Adam Smith, The Wealth of Nations","markets","He meant it as good news about trade. It’s also a reason not to rely on a company’s kindness."],
     ["Power springs up whenever people get together and act in concert …","Hannah Arendt, Crises of the Republic","arendt",""]]
 },
 {
@@ -219,12 +218,12 @@ const HOURS = [
     "Then they ran an experiment on 496 people. A short chat with a chatbot was enough to get people using its words as if they were their own.",
     "They’re only words, and nobody was harmed. But if you can pick up somebody’s vocabulary without deciding to, you can pick up their opinions the same way, along with their opinion of you."],
   problem: [
-    "In the 1500s Montaigne’s closest friend, Étienne de La Boétie, asked why millions of people obey one tyrant when they could easily refuse. He thought it worked like a rope. Five or six favourites do well out of the tyrant. Six hundred people do well out of those six, and six thousand out of the six hundred, until an enormous number of people are each holding on to some small advantage that they’re afraid to lose.",
+    "In the 1500s Montaigne’s closest friend, Étienne de La Boétie, asked why millions of people obey one tyrant when they could easily refuse. He was writing about kings, but the pattern turns up wherever a few people hand out the good jobs. He thought it worked like a rope. Five or six favourites do well out of the tyrant. Six hundred people do well out of those six, and six thousand out of the six hundred, until an enormous number of people are each holding on to some small advantage that they’re afraid to lose.",
     "You’ll see this with AI. Somebody whose own trade is being wiped out will tell you how marvellous it is. They aren’t necessarily stupid or dishonest. Their boss may be listening, or the little work they’ve got left may depend on it. It also hurts to be damaged by something you can’t stop, and it hurts less if you decide that it’s good. The philosopher Jon Elster compares this to the fox in the fable, who can’t reach the grapes and so decides that he never wanted them.",
-    "After that they start to see people differently. If the winners deserve to win, then the losers must have done something wrong, so the neighbour who was laid off should have adapted faster. Sooner or later they have to judge themselves that way too. W. E. B. Du Bois, writing about being black in America, called it “measuring one’s soul by the tape of a world that looks on in amused contempt and pity.” What he described was far worse than losing a trade, but anyone who’s looked down on for long enough can catch the habit.",
+    "After that they start to see people differently. If the winners deserve to win, then the losers must have done something wrong, so the neighbour who was laid off should have adapted faster. Sooner or later they have to judge themselves that way too. Adam Smith, whom nobody could call an enemy of business, thought that people have a foolish and unjust habit of admiring the rich and despising the poor. It’s a bad habit to keep up when you’re the one getting poorer.",
     "Their old friends see them differently as well, and stop telling them things. Meanwhile the owners they’ve been praising don’t know they exist. They’ve walked out on one group without being let into the other."],
   turn: [
-    "If you’re angry, you’re more likely to make the opposite mistake. You may have every right to the anger. But you read about it every day, then it’s all you talk about, then it decides who your friends are, and eventually you’d be a bit lost if somebody fixed the problem. The political theorist Wendy Brown calls these “wounded attachments”. The injury has become your answer to the question of who you are, so you can’t afford to let it heal.",
+    "If you’re angry, you’re more likely to make the opposite mistake. You may have every right to the anger. But you read about it every day, then it’s all you talk about, then it decides who your friends are, and eventually you’d be a bit lost if somebody fixed the problem. By then the injury has become your answer to the question of who you are, so you can’t afford to let it heal.",
     "It’s also a bad deal. If your whole personality is being against AI, then AI is still choosing what you think about all day. The people who own it won’t notice, and your family will.",
     "Try treating it like a motorway that somebody built past your house. They make money from it and you get the noise. You can say so, and campaign against the next one, and still drive on it when you need to get to the hospital. It’s a fact about where you live now, and most days you’ll have other things to think about.",
     "As for not turning into the thing yourself, remember that you have something to lose and it doesn’t. A chatbot will praise your question, agree with you and see both sides of everything, and if it’s wrong, nothing happens to it. You have to go on living near the people you talk to. So say what you think, in the words you’d use at home. Tell people when you don’t know. Disagree with somebody you like, and stay for dinner."],
@@ -236,11 +235,11 @@ const HOURS = [
     ["It would really help you with something","Decide it the way you’d decide about any tool. Who gets the benefit? What are you handing over? Is there a skill you’d lose and want back? If you use it, you don’t have to defend it, and if you don’t, you don’t have to tell everyone."],
     ["You hear yourself defending it","Ask what it would cost you to say the opposite out loud. If the answer is your wages, that’s a good reason to keep quiet at work. It isn’t a reason to believe it."],
     ["You’ve been furious about it for weeks","Pick one thing to do, such as going to a union meeting or writing to somebody who has a vote on it, and give it one evening a week. Stay away from the news about it for the other six. Your anger does nothing to the owners while you’re sitting on the sofa with it."]]],
-  against: "There’s a good case for making an identity out of an injury. Unions, civil rights movements and patients’ groups all started when people looked at each other and said, “This is being done to us.” And when a group of people are told to be calm and practical, it’s often by somebody who’d like them to go away. So find the others, and say “us” when it helps. What you want to avoid is having nothing else to talk about when the meeting’s over.",
+  against: "There’s a good case for making an identity out of an injury. Unions and tenants’ groups started when people looked at each other and said, “This is being done to us.” And when a group of people are told to be calm and practical, it’s often by somebody who’d like them to go away. So find the others, and say “us” when it helps. What you want to avoid is having nothing else to talk about when the meeting’s over.",
   voices: [
-    ["At first he is nothing. Only afterward will he be something, and he himself will have made what he will be.","Jean-Paul Sartre, Existentialism Is a Humanism","existentialism","He means all of us. What happens to you comes into it, but it doesn’t finish the job."],
-    ["It is a peculiar sensation, this double-consciousness, this sense of always looking at one’s self through the eyes of others.","W. E. B. Du Bois, The Souls of Black Folk","double-consciousness","Du Bois wrote this in 1903 about racism, and the words belong to that first."],
-    ["Politicized identity thus enunciates itself, makes claims for itself, only by entrenching, restating, dramatizing, and inscribing its pain in politics …","Wendy Brown","identity-politics","Put simply, if your pain is what gets you heard, you’ll have to keep hold of the pain."]]
+    ["He who lets the world, or his own portion of it, choose his plan of life for him has no need of any other faculty than the ape-like one of imitation.","John Stuart Mill, On Liberty","mill-moral-political",""],
+    ["… nature may lead people, foolishly and unjustly, to admire the rich and despise the poor.","Stanford Encyclopedia, Adam Smith’s Moral and Political Philosophy","smith-moral-political","This is the Encyclopedia’s summary of what worried him."],
+    ["… forced smile which we put on in company where we do not feel at ease in answer to conversation which does not interest us.","Ralph Waldo Emerson, Self-Reliance","emerson","Emerson counted this as a way of giving yourself up. He also disliked what he called “the foolish face of praise”."]]
 },
 {
   id: "examen",

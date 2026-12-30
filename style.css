@@ -74,7 +74,7 @@ blockquote footer span{display:block;margin-top:6px;max-width:52ch}
 .recipes{border-top:2px solid var(--i)}summary{font:500 32px/1.1 "Grenze Gotisch",serif;padding:14px 0;cursor:pointer}details{border-bottom:1px solid var(--i)}dl{display:grid;grid-template-columns:190px minmax(0,1fr);gap:10px 24px;margin:0 0 22px;max-width:860px}dt{font-weight:700}dd{margin:0}
 .plain{margin-top:18px}
 /* cover */
-#cover .open{min-height:calc(100vh - 92px)}#cover p{font-size:21px}
+#cover .open{min-height:calc(100vh - 92px)}#cover p{font-size:21px}#cover p.small{font-size:16px;margin-top:1.4em}
 /* candles */
 #candles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;align-items:end;margin-top:24px}
 .candle{text-align:center}.stage{height:190px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
